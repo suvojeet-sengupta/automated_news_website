@@ -1,6 +1,126 @@
 {
-    "lastUpdatedAt": "2026-11-30T14:50:35.563674Z",
+    "lastUpdatedAt": "2026-12-01T05:25:26.566583Z",
     "articles": [
+        {
+            "source": {
+                "id": "0a4c92a1a91d0994627a96e134064d69",
+                "name": "Medical Xpress",
+                "url": "https://medicalxpress.com",
+                "country": "gb"
+            },
+            "title": "AI helps spot unsuspected cancers in the lungs on routine chest X-rays",
+            "url": "https://medicalxpress.com/news/2026-11-ai-unsuspected-cancers-lungs-routine.html",
+            "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/chest-x-ray.jpg",
+            "publishedAt": "2026-11-30T17:20:01Z"
+        },
+        {
+            "source": {
+                "id": "cadb39a62eb53fe1fd1524fc363c0a5f",
+                "name": "BayToday",
+                "url": "https://www.baytoday.ca",
+                "country": "ca"
+            },
+            "title": "Energy minister makes case for Canada-U.S. co-operation in Washington",
+            "url": "https://www.baytoday.ca/national-news/energy-minister-makes-case-for-canada-us-co-operation-in-washington-13074215",
+            "urlToImage": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/983037222d3cc6e7ac002dbced18a60fb514a0510cc71a02f9d9bc406d7c2b23.jpg;w=1200;h=800;mode=crop",
+            "publishedAt": "2026-11-30T17:18:57Z"
+        },
+        {
+            "source": {
+                "id": "0ce70f407e0fa82ddaeeb29243aa8210",
+                "name": "SooToday",
+                "url": "https://www.sootoday.com",
+                "country": "ca"
+            },
+            "title": "Energy minister makes case for Canada-U.S. co-operation in Washington",
+            "url": "https://www.sootoday.com/national-news/energy-minister-makes-case-for-canada-us-co-operation-in-washington-13074215",
+            "urlToImage": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/983037222d3cc6e7ac002dbced18a60fb514a0510cc71a02f9d9bc406d7c2b23.jpg;w=1200;h=800;mode=crop",
+            "publishedAt": "2026-11-30T17:18:57Z"
+        },
+        {
+            "source": {
+                "id": "7f6e8514e9d8f8376aaa9a7229861518",
+                "name": "PerthNow",
+                "url": "https://www.perthnow.com.au",
+                "country": "au"
+            },
+            "title": "UK PM warns AI could outpace control after cyberattack",
+            "url": "https://www.perthnow.com.au/news/crime/uk-pm-warns-ai-could-outpace-control-after-cyberattack-c-23233790",
+            "urlToImage": "https://images.perthnow.com.au/publication/C-23233790/b9aef2cb26c1bdea9806a1efb89cf8ce5e31b138-16x9-x0y0w1280h720.jpg?imwidth=1200",
+            "publishedAt": "2026-11-30T17:18:15Z"
+        },
+        {
+            "source": {
+                "id": "92021aca7322dc2b29226023c35d9a4a",
+                "name": "The Canberra Times",
+                "url": "https://www.canberratimes.com.au",
+                "country": "au"
+            },
+            "title": "UK PM warns AI could outpace control after cyberattack",
+            "url": "https://www.canberratimes.com.au/story/9400957/uk-pm-warns-ai-could-outpace-control-after-cyberattack/",
+            "urlToImage": "https://www.canberratimes.com.au/images/transform/v1/crop/frm/silverstone-feed-data/651a4165-ce86-4a65-8ea3-23440aa3c1c3.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+            "publishedAt": "2026-11-30T17:17:30Z"
+        },
+        {
+            "source": {
+                "id": "384b3c633f1aa3e0a1bcb208f94d519d",
+                "name": "SFGATE",
+                "url": "https://www.sfgate.com",
+                "country": "us"
+            },
+            "title": "UK's Burnham warns the world is at an AI tipping point and the technology needs guardrails",
+            "url": "https://www.sfgate.com/news/world/article/uk-s-burnham-warns-the-world-is-at-an-ai-tipping-22556570.php",
+            "urlToImage": "https://s.hdnux.com/photos/01/70/05/00/31477770/3/rawImage.jpg",
+            "publishedAt": "2026-11-30T16:56:57Z"
+        },
+        {
+            "source": {
+                "id": "869aa6d4178b4cc8a4cd0af3276979c5",
+                "name": "TMZ",
+                "url": "https://www.tmz.com",
+                "country": "us"
+            },
+            "title": "Iran's Security Chief Threatens To Attack A.I. Data Centers If U.S. Restarts War",
+            "url": "https://www.tmz.com/2026/11/30/iran-threatens-ai-data-centers-attack-if-war-resumes/",
+            "urlToImage": "https://imagez.tmz.com/image/2c/16by9/2026/11/30/2c01e742476b4fceb442d3dca8c06938_xl.png",
+            "publishedAt": "2026-11-30T16:48:30Z"
+        },
+        {
+            "source": {
+                "id": "d5a02d07558c5563d72576efc406e608",
+                "name": "ABC17News.com",
+                "url": "https://abc17news.com",
+                "country": "us"
+            },
+            "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+            "url": "https://abc17news.com/money/cnn-business-consumer/2026/11/30/anthropic-is-pausing-the-release-of-advanced-ai-models-to-improve-safety/",
+            "urlToImage": "https://abc17news.b-cdn.net/abc17news.com/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXgzaGxnMXEwMDAzM2I2dG9oMGNjaHp0-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteDNnOXhrbDAweDQyN293OWMxMDRwOWI.jpg",
+            "publishedAt": "2026-11-30T16:47:07Z"
+        },
+        {
+            "source": {
+                "id": "26269dbc42635df9af8c24f3cdab8e37",
+                "name": "Cable News Network",
+                "url": "https://edition.cnn.com",
+                "country": "us"
+            },
+            "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+            "url": "https://edition.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+            "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2305298415.jpg?c=16x9&q=w_800,c_fill",
+            "publishedAt": "2026-11-30T16:47:07Z"
+        },
+        {
+            "source": {
+                "id": "0a4c92a1a91d0994627a96e134064d69",
+                "name": "Medical Xpress",
+                "url": "https://medicalxpress.com",
+                "country": "gb"
+            },
+            "title": "AI chatbots may change how young adults seek mental health support",
+            "url": "https://medicalxpress.com/news/2026-11-ai-chatbots-young-adults-mental.html",
+            "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/chatbots-2.jpg",
+            "publishedAt": "2026-11-30T16:00:06Z"
+        },
         {
             "source": {
                 "id": "10cbfb3760cfcdeb78c733c527f0e814",
@@ -120,6 +240,87 @@
             "url": "https://itwire.com/guest-articles/guest-opinion/why-2027-will-be-the-year-businesses-demand-more-from-travel-and-expense-management",
             "urlToImage": "https://media.itwire.com/2026/11/30/why-2027-will-be-the-year-businesses-demand-more-from-travel-and-expense-management-282463c692cd.webp",
             "publishedAt": "2026-11-30T00:40:50Z"
+        },
+        {
+            "source": {
+                "name": "rutlandherald"
+            },
+            "title": "AP Technology SummaryBrief at 11:10 a.m. EST",
+            "url": "https://www.rutlandherald.com/news/business/ap-technology-summarybrief-at-11-10-a-m-est/article_192fc3d7-4617-52d2-acdb-b7f3a2057af0.html",
+            "urlToImage": "https://bloximages.chicago2.vip.townnews.com/rutlandherald.com/content/tncms/custom/image/21fa4cf2-cde4-11eb-949b-3b99a2a8f984.jpg?resize=600%2C600",
+            "publishedAt": "2026-11-30 16:10:16"
+        },
+        {
+            "source": {
+                "name": "prnewswire_apac"
+            },
+            "title": "IRCAI and AWS Select 10 New Startups for the 2026 Compute for Climate Fellowship",
+            "url": "https://www.prnewswire.com/apac/news-releases/ircai-and-aws-select-10-new-startups-for-the-2026-compute-for-climate-fellowship-302952161.html",
+            "urlToImage": "https://mmx.prnewswire.com/media/MS2044131/IRCAI_and_AWS.jpg?id=OA3104240&p=original",
+            "publishedAt": "2026-11-30 16:00:00"
+        },
+        {
+            "source": {
+                "name": "cision"
+            },
+            "title": "AI Infrastructure Market to Reach USD 96.12 Billion by 2035, Growing at 14.26% CAGR - Market Growth Reports",
+            "url": "https://www.prnewswire.com/news-releases/ai-infrastructure-market-to-reach-usd-96-12-billion-by-2035--growing-at-14-26-cagr---market-growth-reports-302952771.html",
+            "urlToImage": "https://mmx.prnewswire.com/media/MS2037671/MGR-02.jpg?id=OA3105005&p=original",
+            "publishedAt": "2026-11-30 15:45:00"
+        },
+        {
+            "source": {
+                "name": "forbes"
+            },
+            "title": "The Hard Route To Superintelligence Cannot Be Outsourced",
+            "url": "https://www.forbes.com/councils/forbestechcouncil/2026/11/30/the-hard-route-to-superintelligence-cannot-be-outsourced/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/6809555ae4526606d11fadd4/0x0.jpg?width=960",
+            "publishedAt": "2026-11-30 15:30:00"
+        },
+        {
+            "source": {
+                "name": "indiandefensenews_in"
+            },
+            "title": "Agrani Labs Targets 2028 Debut With Indigenous AI GPU To Challenge Nvidia",
+            "url": "https://www.indiandefensenews.in/2026/11/agrani-labs-targets-2028-debut-with.html",
+            "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsIg9MEonreBMkcm8h6VD8N7ZXUd9rTmRfFmlouy8s5lVN9_sDHRkytnQmDcGjG2hpjWu6i8678_kDdnHHR2VFLhoCt8HR3x4Qi3Q7X36N55ivltgGWvSeS9gKZHSScZb9Zz0Ct7VqDWuV6xDzTO0Vgm3f2PNJsl5MtLsfHVvfKJDlkpXZdsIe1yEz51g/s72-c/Agrani_Labs_Chip_Manufacturing.jpg",
+            "publishedAt": "2026-11-30 15:28:00"
+        },
+        {
+            "source": {
+                "name": "siliconangle"
+            },
+            "title": "HPE modernizes Nonstop systems and adds real-time analytics",
+            "url": "https://siliconangle.com/2026/11/30/hpe-modernizes-nonstop-systems-and-adds-real-time-analytics/",
+            "urlToImage": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/Nonstop_T90_X6_Rack_Light_Front-scaled.png",
+            "publishedAt": "2026-11-30 14:00:13"
+        },
+        {
+            "source": {
+                "name": "thecsrjournal"
+            },
+            "title": "Nvidia-Backed Sakana AI CEO Warns Foundation Models Losing Value as Cheaper AI Training Becomes Feasible",
+            "url": "https://thecsrjournal.in/nvidia-backed-sakana-ai-ceo-warns-foundation-models-losing-value-cheaper-ai-training-becomes-feasible",
+            "urlToImage": "https://thecsrjournal.in/wp-content/uploads/2026/11/3E5A0401201.webp",
+            "publishedAt": "2026-11-30 12:39:32"
+        },
+        {
+            "source": {
+                "name": "dnaindia"
+            },
+            "title": "How Senthil Kumar Subramani Is Applying Generative AI to Address Challenges in Semiconductor Design",
+            "url": "https://www.dnaindia.com/insights/report-how-senthil-kumar-subramani-is-applying-generative-ai-to-address-challenges-in-semiconductor-design-3224854",
+            "urlToImage": "https://cdn.dnaindia.com/sites/default/files/styles/third/public/2026/11/30/2762799-whatsapp-image-2026-11-25-at-6.37.24-pm.jpeg",
+            "publishedAt": "2026-11-30 11:58:04"
+        },
+        {
+            "source": {
+                "name": "hindustantimes"
+            },
+            "title": "AI isn’t going rogue, it just likes to please: GoDaddy’s Bala Dalvi on building guardrails, human oversight",
+            "url": "https://www.hindustantimes.com/technology/ai-isn-t-going-rogue-it-just-likes-to-please-godaddy-s-bala-dalvi-on-building-guardrails-human-oversight-101796038336818.html",
+            "urlToImage": "https://www.hindustantimes.com/ht-img/img/2026/11/30/1600x900/logo/Bala_Dhalvi_1796038541930_yS5M_1796038546918_OXkk_f8a51ba6-2cf3-4a2b-b6ef-8f7ba0ee71f5_UR9Y.png",
+            "publishedAt": "2026-11-30 11:39:17"
         },
         {
             "source": {
@@ -3087,189 +3288,6 @@
             "url": "https://www.tribuneindia.com/news/business/ai-adoption-to-sustain-demand-for-indian-it-services-firms-labour-based-models-face-pressure-report/",
             "urlToImage": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTZiYWUzY2UwLWU3ZDQtMTFmMS05NjM3LTViY2YwYzFjMTk4YS5qcGc=",
             "publishedAt": "2026-11-24T06:58:07Z"
-        },
-        {
-            "source": {
-                "id": "6330fe7e7b8cfc9b8540c05881fcc289",
-                "name": "U.Today",
-                "url": "https://u.today",
-                "country": "ae"
-            },
-            "title": "Ethereum Foundation Sounds Alarm Over AI Threats",
-            "url": "https://u.today/ethereum-foundation-sounds-alarm-over-ai-threats",
-            "urlToImage": "https://u.today/sites/default/files/styles/twitterwithoutlogo/public/2026-11/IMG_0340.jpeg",
-            "publishedAt": "2026-11-24T06:54:22Z"
-        },
-        {
-            "source": {
-                "id": "f282f77e41f55d72f00fefcaccc92954",
-                "name": "ANI (Asian News International)",
-                "url": "https://www.aninews.in",
-                "country": "in"
-            },
-            "title": "AI adoption to sustain demand for Indian IT services firms; labour-based models face pressure: Report",
-            "url": "https://www.aninews.in/news/business/ai-adoption-to-sustain-demand-for-indian-it-services-firms-labour-based-models-face-pressure-report20261124122411/",
-            "urlToImage": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261124065054-thumbnail-320x180-70.jpg",
-            "publishedAt": "2026-11-24T06:54:11Z"
-        },
-        {
-            "source": {
-                "id": "9be5b4bbb9f248b07ea426a1fb9ba55c",
-                "name": "Australian Financial Review",
-                "url": "https://www.afr.com",
-                "country": "au"
-            },
-            "title": "Push to hold companies legally liable for their AI agents",
-            "url": "https://www.afr.com/politics/federal/push-to-hold-companies-legally-liable-for-their-ai-agents-20261124-p61gt3",
-            "urlToImage": "https://static.ffx.io/images/$zoom_0.2613%2C$multiply_3%2C$ratio_1.777778%2C$width_1059%2C$x_156%2C$y_0/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/01f615915711c3f271f002ce8b106b6937aee241",
-            "publishedAt": "2026-11-24T06:47:01Z"
-        },
-        {
-            "source": {
-                "id": "628299239469ffa8b7dbb809aabbcc2e",
-                "name": "Analytics India Magazine",
-                "url": "https://analyticsindiamag.com",
-                "country": "in"
-            },
-            "title": "How Will AI Change Jobs in India? The Roles at Risk & Those on the Rise",
-            "url": "https://analyticsindiamag.com/ai-features/how-will-ai-change-jobs-in-india-the-skills-roles-and-workers-at-risk",
-            "urlToImage": "https://analyticsindiamag.com/cdn-cgi/image/width=1200,height=675,fit=cover,quality=70,format=jpeg/https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1795498386379-56lcde.webp",
-            "publishedAt": "2026-11-24T06:46:31Z"
-        },
-        {
-            "source": {
-                "name": "digitaltrends"
-            },
-            "title": "I tried gaming on Nvidia’s new RTX Spark, and those 180fps hide half the story",
-            "url": "https://www.digitaltrends.com/computing/i-tried-gaming-on-nvidias-new-rtx-spark-and-those-180fps-hide-half-the-story/",
-            "urlToImage": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/RTX-Spark-Marvel-Rivals-gaming-Featured.jpeg?resize=440%2C292&ssl=1",
-            "publishedAt": "2026-11-24 23:29:35"
-        },
-        {
-            "source": {
-                "name": "economictimes_indiatimes"
-            },
-            "title": "AI fails to deliver significant earnings gains for most banks despite productivity boost: McKinsey",
-            "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-fails-to-deliver-significant-earnings-gains-for-most-banks-despite-productivity-boost-mckinsey/articleshow/136148515.cms",
-            "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-254700,resizemode-75,msid-136148515/tech/artificial-intelligence/ai-fails-to-deliver-significant-earnings-gains-for-most-banks-despite-productivity-boost-mckinsey.jpg",
-            "publishedAt": "2026-11-24 23:18:54"
-        },
-        {
-            "source": {
-                "name": "laconiadailysun"
-            },
-            "title": "What are AI chips, and what’s so special about Nvidia’s?",
-            "url": "https://www.laconiadailysun.com/around_the_web/what-are-ai-chips-and-what-s-so-special-about-nvidia-s/article_24082cc9-6f70-5989-b131-ff7e188486bb.html",
-            "urlToImage": "https://bloximages.newyork1.vip.townnews.com/laconiadailysun.com/content/tncms/assets/v3/editorial/b/98/b9832617-667a-5f11-bd29-803447f8ad6e/6b06021e93a45.image.jpg?resize=300%2C200",
-            "publishedAt": "2026-11-24 21:04:11"
-        },
-        {
-            "source": {
-                "name": "theconversation"
-            },
-            "title": "What are AI chips, and what’s so special about Nvidia’s?",
-            "url": "https://theconversation.com/what-are-ai-chips-and-whats-so-special-about-nvidias-297128",
-            "urlToImage": "https://images.theconversation.com/files/773737/original/file-20261123-62-op3d0l.jpg?ixlib=rb-4.1.1&rect=0%2C401%2C6000%2C3000&q=45&auto=format&w=1356&h=668&fit=crop",
-            "publishedAt": "2026-11-24 20:08:14"
-        },
-        {
-            "source": {
-                "name": "hpcwire"
-            },
-            "title": "AI and Medicine: The Physician’s Role, Research and Education, and the Ultimate Measure of AI Benefit",
-            "url": "https://www.hpcwire.com/2026/11/24/ai-and-medicine-the-physicians-role-research-and-education-and-the-ultimate-measure-of-ai-benefit/",
-            "urlToImage": "https://www.hpcwire.com/wp-content/uploads/2026/11/AI_shutterstock_Toey-Andante.jpg",
-            "publishedAt": "2026-11-24 20:00:42"
-        },
-        {
-            "source": {
-                "name": "hackernoon"
-            },
-            "title": "500 Blog Posts To Learn About Blockchain",
-            "url": "https://hackernoon.com/500-blog-posts-to-learn-about-blockchain",
-            "urlToImage": "https://cdn.hackernoon.com/images/github/blockchain-776.png",
-            "publishedAt": "2026-11-24 15:02:26"
-        },
-        {
-            "source": {
-                "name": "thehawk_in"
-            },
-            "title": "Global AI spending to hit $4 trillion in 2027 as infrastructure outlay surges: Report",
-            "url": "https://www.thehawk.in/news/economy-and-business/global-ai-spending-to-hit-4-trillion-in-2027-as-infrastructure-outlay-surges-report",
-            "urlToImage": "https://media.thehawk.in/1d468bd3-8338-469e-8ebb-a8d016eb1b1f/global-ai-spending-to-hit-4-trillion-in-2027-as-infrastructure-outlay-95eb8b62-b202-4fa2-b200-dbaa74a94710.webp",
-            "publishedAt": "2026-11-24 14:00:01"
-        },
-        {
-            "source": {
-                "name": "bhaskarlive_in"
-            },
-            "title": "Global AI spending to hit $4 trillion in 2027 as infrastructure outlay surges: Report",
-            "url": "https://bhaskarlive.in/others/global-ai-spending-to-hit-4-trillion-in-2027-as-infrastructure-outlay-surges-report-2169646",
-            "urlToImage": "https://assets.bhaskarlive.in/h-upload/2026/11/24/1437573-202611244023968.webp",
-            "publishedAt": "2026-11-24 13:56:47"
-        },
-        {
-            "source": {
-                "name": "daijiworld"
-            },
-            "title": "Yenepoya to host International Conference on AI, Quantum Computing on November 25–26",
-            "url": "https://daijiworld.com/news/newsDisplay?newsID=1336200",
-            "urlToImage": "https://daijiworld.ap-south-1.linodeobjects.com/Linode/images3/NJC_Yenepoya_24112026_1.jpg",
-            "publishedAt": "2026-11-24 12:13:02"
-        },
-        {
-            "source": {
-                "name": "worldpharmatoday"
-            },
-            "title": "Transforming Computational Drug Discovery Through the Integration of Foundation Models",
-            "url": "https://www.worldpharmatoday.com/drug-research/transforming-computational-drug-discovery-through-the-integration-of-foundation-models/",
-            "urlToImage": "https://www.worldpharmatoday.com/wp-content/uploads/2026/11/foundation-models.webp",
-            "publishedAt": "2026-11-24 11:59:17"
-        },
-        {
-            "source": {
-                "name": "marketscale"
-            },
-            "title": "Dell's AI agent gateway cut token use up to 76% in internal tests",
-            "url": "https://www.marketscale.com/industries/software-and-technology/dells-ai-agent-gateway-cut-token-use-up-to-76-in-internal-tests",
-            "urlToImage": "https://res.cloudinary.com/marketscalecms/image/upload/c_fill,g_auto,ar_16:9,w_1200/f_auto,q_auto/v1/payload/media/news-cover-dells-ai-agent-gateway-cut-token-use-up-to-76-in-int-3ebb39bf-ef43-4763-b5a1-0dfc96404b2f?_a=BAMAABiw0",
-            "publishedAt": "2026-11-24 11:44:00"
-        },
-        {
-            "source": {
-                "name": "wccftech"
-            },
-            "title": "Tesla Is Running A 1-Billion-Parameter AI Model Inside Its Cars To Generate Real-Time Visuals At 36 FPS",
-            "url": "https://wccftech.com/tesla-is-running-a-1-billion-parameter-ai-model-inside-its-cars-to-generate-real-time-visuals-at-36-fps/",
-            "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-68-1456x819.jpg",
-            "publishedAt": "2026-11-24 11:15:04"
-        },
-        {
-            "source": {
-                "name": "daijiworld"
-            },
-            "title": "Yenepoya to host international conference on AI, quantum computing on Nov 25–26",
-            "url": "https://daijiworld.com/news/newsDisplay?newsID=1336171",
-            "urlToImage": "https://daijiworld.ap-south-1.linodeobjects.com/Linode/images3/iccai_241126_1.jpg",
-            "publishedAt": "2026-11-24 10:12:25"
-        },
-        {
-            "source": {
-                "name": "theprint"
-            },
-            "title": "Jensen Huang’s return added $1 trillion to Nvidia’s value. How can one man do that?",
-            "url": "https://theprint.in/theprint-essential/jensen-huangs-return-added-1-trillion-to-nvidias-value-how-can-one-man-do-that/3107263/",
-            "urlToImage": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/11/Jensen-Huang.jpg",
-            "publishedAt": "2026-11-24 07:33:26"
-        },
-        {
-            "source": {
-                "name": "aithority"
-            },
-            "title": "Sunway Group Accelerates Secure and Sovereign Enterprise-wide Artificial Intelligence With HPE",
-            "url": "https://aithority.com/it-and-devops/cloud/sunway-group-accelerates-secure-and-sovereign-enterprise-wide-artificial-intelligence-with-hpe/",
-            "urlToImage": "https://aithority.com/wp-content/uploads/2026/11/7xm.xyz122199-1.jpg",
-            "publishedAt": "2026-11-24 07:32:03"
         }
     ]
 }
