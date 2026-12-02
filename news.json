@@ -1,6 +1,207 @@
 {
-    "lastUpdatedAt": "2026-12-02T01:00:39.386223Z",
+    "lastUpdatedAt": "2026-12-02T23:44:57.709773Z",
     "articles": [
+        {
+            "source": {
+                "id": "3d24c816061d69b2e23b8583aed9b447",
+                "name": "Euronews",
+                "url": "https://www.euronews.com",
+                "country": "fr"
+            },
+            "title": "French President Macron and Dutch PM Jetten host tech creators summit in Paris",
+            "url": "https://www.euronews.com/2026/12/02/french-president-macron-and-dutch-pm-jetten-host-tech-creators-summit-in-paris",
+            "urlToImage": "https://images.euronews.com/articles/stories/10/01/67/89/1200x675_cmsv2_dbe0c05f-0b44-5d1f-9076-209efe0868af-10016789.jpg",
+            "publishedAt": "2026-12-02T11:21:17Z"
+        },
+        {
+            "source": {
+                "id": "9a9a0fb79c70bbf499d39baca94921ae",
+                "name": "Times of India",
+                "url": "https://timesofindia.indiatimes.com",
+                "country": "in"
+            },
+            "title": "Karnataka's Anthropic partnership puts AI skills and public services at the centre of its technology strategy",
+            "url": "https://timesofindia.indiatimes.com/technology/aiq/karnatakas-anthropic-partnership-puts-ai-skills-and-public-services-at-the-centre-of-its-technology-strategy/articleshow/136371342.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/msid-136371570,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "publishedAt": "2026-12-02T11:18:00Z"
+        },
+        {
+            "source": {
+                "id": "a7ae5ecb2b2c41a3addf1d2e51ceb032",
+                "name": "Firstpost",
+                "url": "https://www.firstpost.com",
+                "country": "in"
+            },
+            "title": "David Fincher defends AI use in Brad Pitt's 'Cliff Booth' after backlash: 'I'm not apologising'",
+            "url": "https://www.firstpost.com/lifestyle/david-fincher-ai-backlash-cliff-booth-brad-pitt-14064104.html",
+            "urlToImage": "https://images.firstpost.com/uploads/2026/12/ddl-17-2026-12-750606e987be0c50c4996d3fb8fc41e6-1200x675.jpg?im=FitAndFill,width=1200,height=675",
+            "publishedAt": "2026-12-02T11:10:49Z"
+        },
+        {
+            "source": {
+                "id": "69a24b80e5bce5a07f808f5ea84c434b",
+                "name": "Arkansas Online",
+                "url": "https://www.arkansasonline.com",
+                "country": "us"
+            },
+            "title": "Nvidia chips found at firms tied to Alice Huang",
+            "url": "https://www.arkansasonline.com/news/2026/dec/02/nvidia-chips-found-at-firms-tied-to-alice-huang/",
+            "urlToImage": "https://wehco.media.clients.ellingtoncms.com/static-4/teaser_images/www.arkansasonline.com_default.jpg",
+            "publishedAt": "2026-12-02T10:39:00Z"
+        },
+        {
+            "source": {
+                "id": "f2ddccedc9e60d844e7a1045928cad48",
+                "name": "Lokmat Times",
+                "url": "https://www.lokmattimes.com",
+                "country": "in"
+            },
+            "title": "gatewayi Launches gatewAI ONE Platform to Transform GCCs in India",
+            "url": "https://www.lokmattimes.com/business/gatewayi-launches-gatewai-one-platform-to-transform-gccs-in-india-a001-w01/",
+            "urlToImage": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261202102751_yAgwggI_202612.jpg",
+            "publishedAt": "2026-12-02T10:28:05Z"
+        },
+        {
+            "source": {
+                "id": "9a9a0fb79c70bbf499d39baca94921ae",
+                "name": "Times of India",
+                "url": "https://timesofindia.indiatimes.com",
+                "country": "in"
+            },
+            "title": "ROAI takes centre stage in boardrooms as AI spending faces litmus test",
+            "url": "https://timesofindia.indiatimes.com/business/india-business/roai-takes-centre-stage-in-boardrooms-as-ai-spending-faces-litmus-test/articleshow/136369157.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/msid-136369220,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "publishedAt": "2026-12-02T10:13:00Z"
+        },
+        {
+            "source": {
+                "id": "ed23d65928efaec6669dd2212a773d9f",
+                "name": "EUROPE SAYS",
+                "url": "https://www.europesays.com",
+                "country": "us"
+            },
+            "title": "AI Detects DNA Repair Defects Across Cancers",
+            "url": "https://www.europesays.com/3415721/",
+            "urlToImage": "https://www.europesays.com/wp-content/uploads/2026/12/1796204588.jpeg",
+            "publishedAt": "2026-12-02T09:43:06Z"
+        },
+        {
+            "source": {
+                "id": "3bd4bd306c42647825fa42989624c036",
+                "name": "Livemint",
+                "url": "https://www.livemint.com",
+                "country": "in"
+            },
+            "title": "FICCI chief says wages catching up with profits as hiring picks up",
+            "url": "https://www.livemint.com/industry/ficci-chief-says-wages-catching-up-with-profits-as-hiring-picks-up-11796195759017.html",
+            "urlToImage": "https://www.livemint.com/lm-img/img/2026/12/02/1600x900/logo/vs_1796203498310_Q24C_1796203507279_vCS6_a885042b-2cfd-437a-88cd-eefc3b48e284_14Py.jpg",
+            "publishedAt": "2026-12-02T09:31:03Z"
+        },
+        {
+            "source": {
+                "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
+                "name": "CNBC TV18",
+                "url": "https://www.cnbctv18.com",
+                "country": "in"
+            },
+            "title": "From buying a policy to filing a claim: How AI is changing your insurance experience",
+            "url": "https://www.cnbctv18.com/personal-finance/from-buying-policy-to-filing-claim-how-ai-changing-insurance-experience-20046446.htm",
+            "urlToImage": "https://images.cnbctv18.com/uploads/2026/12/image-2026-12-f0a2455a9aaaf678feb2063e191956bd.jpg?im=FitAndFill,width=1200,height=675",
+            "publishedAt": "2026-12-02T09:24:46Z"
+        },
+        {
+            "source": {
+                "id": "76a2f820b104591b97fed1b0932cec38",
+                "name": "Business Today",
+                "url": "https://www.businesstoday.in",
+                "country": "in"
+            },
+            "title": "Abbott India gets Buy call from ICICI Securities with 22% upside; check stock reaction",
+            "url": "https://www.businesstoday.in/markets/stocks/story/abbott-india-gets-buy-call-from-icici-securities-with-22-upside-check-stock-reaction-570736-2026-12-02",
+            "urlToImage": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b0fe1a7dba65-abbott-india-shares-fell-to-a-low-of-rs-27-34735-on-wednesday--down-146-from-their-previous-close-021518705-16x9.png",
+            "publishedAt": "2026-12-02T09:23:20Z"
+        },
+        {
+            "source": {
+                "name": "pcquest"
+            },
+            "title": "AWS re:Invent 2026: The next AI battle is over execution, not intelligence",
+            "url": "https://www.pcquest.com/artificial-intelligence/aws-reinvent-2026-12860111",
+            "urlToImage": "https://img-cdn.publive.online/pcq/media/media_files/2026/12/02/aws-re_invent-ai-chip-showcase-2026-12-02-17-07-38.png",
+            "publishedAt": "2026-12-02 11:38:55"
+        },
+        {
+            "source": {
+                "name": "news18"
+            },
+            "title": "Why China's AI Founders Are Fleeing To Singapore; Is India Losing Out On A Big Opportunity?",
+            "url": "https://www.news18.com/explainers/why-chinas-ai-founders-are-fleeing-to-singapore-is-india-losing-out-on-a-big-opportunity-shil-ws-l-10449889.html",
+            "urlToImage": "https://images.news18.com/ibnlive/uploads/2026/12/Singapore-AI-talent-2026-12-0cd2b52a419835b287bae33cdbd04f95-1200x800.png",
+            "publishedAt": "2026-12-02 11:24:17"
+        },
+        {
+            "source": {
+                "name": "nynewscast"
+            },
+            "title": "AI Data Center Market: The USD 133.51 Billion Opportunity Powering the Next Era of Enterprise AI Transformation| Fortune Business Insights™",
+            "url": "https://nynewscast.com/ai-data-center-market-the-usd-133-51-billion-opportunity-powering-the-next-era-of-enterprise-ai-transformation-fortune-business-insights-314892/",
+            "urlToImage": "https://nynewscast.com/wp-content/uploads/2026/12/Fortune-Business-Insights-Logo-1-scaled.jpg",
+            "publishedAt": "2026-12-02 10:01:00"
+        },
+        {
+            "source": {
+                "name": "nynewsly"
+            },
+            "title": "AI Data Center Market: The USD 133.51 Billion Opportunity Powering the Next Era of Enterprise AI Transformation| Fortune Business Insights™",
+            "url": "https://nynewsly.com/ai-data-center-market-the-usd-133-51-billion-opportunity-powering-the-next-era-of-enterprise-ai-transformation-fortune-business-insights/70846/",
+            "urlToImage": "https://nynewsly.com/wp-content/themes/publisher/images/default-thumb/large.png",
+            "publishedAt": "2026-12-02 10:01:00"
+        },
+        {
+            "source": {
+                "name": "cision"
+            },
+            "title": "AI Data Center Market: The USD 133.51 Billion Opportunity Powering the Next Era of Enterprise AI Transformation| Fortune Business Insights™",
+            "url": "https://www.prnewswire.com/news-releases/ai-data-center-market-the-usd-133-51-billion-opportunity-powering-the-next-era-of-enterprise-ai-transformation-fortune-business-insights-302955243.html",
+            "urlToImage": "https://mmx.prnewswire.com/media/MS1169085/Fortune-Business-Insights-Logo.jpg?id=OA3107651&p=original",
+            "publishedAt": "2026-12-02 10:01:00"
+        },
+        {
+            "source": {
+                "name": "techrseries"
+            },
+            "title": "Workforce Entropy HRtech: Understanding How Organizational Knowledge And Capability Decay Over Time?",
+            "url": "https://techrseries.com/featured/workforce-entropy-hrtech-understanding-how-organizational-knowledge-and-capability-decay-over-time/",
+            "urlToImage": "https://techrseries.com/wp-content/uploads/2026/12/Workforce-Entropy-HRtech-Understanding-how-organizational-knowledge-and-capability-decay-over-time-5.png",
+            "publishedAt": "2026-12-02 07:21:34"
+        },
+        {
+            "source": {
+                "name": "aithority"
+            },
+            "title": "Spatial Storytelling AI – Turning Physical Environments Into Interactive Narratives",
+            "url": "https://aithority.com/ait-featured-posts/spatial-storytelling-ai-turning-physical-environments-into-interactive-narratives/",
+            "urlToImage": "https://aithority.com/wp-content/uploads/2026/12/Spatial-Storytelling-AI-Turning-physical-environments-into-interactive-narratives2.jpg",
+            "publishedAt": "2026-12-02 07:21:30"
+        },
+        {
+            "source": {
+                "name": "cfotech_in"
+            },
+            "title": "Google & ICT Academy launch free AP student scheme",
+            "url": "https://cfotech.in/story/google-ict-academy-launch-free-ap-student-scheme",
+            "urlToImage": "https://cfotech.in/uploads/story/2026/12/02/compatible_image-story-327344.jpg",
+            "publishedAt": "2026-12-02 06:52:42"
+        },
+        {
+            "source": {
+                "name": "itbrief_in"
+            },
+            "title": "Google & ICT Academy launch free AP student scheme",
+            "url": "https://itbrief.in/story/google-ict-academy-launch-free-ap-student-scheme",
+            "urlToImage": "https://itbrief.in/uploads/story/2026/12/02/compatible_image-story-327344.jpg",
+            "publishedAt": "2026-12-02 06:52:42"
+        },
         {
             "source": {
                 "id": "aa569bbaa7b7ef97f7cf8df3cf902947",
@@ -3096,234 +3297,6 @@
             "url": "https://www.indiatoday.in/india/story/cji-surya-kant-judicial-introspection-ai-digital-crimes-affordable-justice-3046943-2026-11-25",
             "urlToImage": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/surya-kant-250412696-16x9_0.jpg?VersionId=nPaByLdKhcv_4nc9puhlj3wyYPGTgC7a",
             "publishedAt": "2026-11-25T16:05:32Z"
-        },
-        {
-            "source": {
-                "id": "29e94cdd2d4f6a3ca7108bb0293087c6",
-                "name": "CNBC",
-                "url": "https://www.cnbc.com",
-                "country": "us"
-            },
-            "title": "Anthropic's stock has been a clunker post-IPO. Why that matters for the AI trade",
-            "url": "https://www.cnbc.com/investingclub/2026/11/25/anthropics-stock-has-been-a-clunker-post-ipo-why-that-matters-for-the-ai-trade.html",
-            "urlToImage": "https://image.cnbcfm.com/api/v1/image/108555553-1795111066483-108555553-1795107330360-gettyimages-2305893920-mms15509_wkojpdxh.jpeg?v=1795111106&w=1920&h=1080",
-            "publishedAt": "2026-11-25T16:05:25Z"
-        },
-        {
-            "source": {
-                "id": "7c666ee953f873d3057b310220f510df",
-                "name": "The Manila Times",
-                "url": "https://www.manilatimes.net",
-                "country": "ph"
-            },
-            "title": "UA&P expo features logistics technology",
-            "url": "https://www.manilatimes.net/2026/11/26/campus-press/uap-expo-features-logistics-technology/2477940",
-            "urlToImage": "https://manilatimes.net/manilatimes/uploads/images/2026/11/25/1324786.jpg",
-            "publishedAt": "2026-11-25T16:01:00Z"
-        },
-        {
-            "source": {
-                "id": "1e30d944d63d9090db5a2c2e28a8772f",
-                "name": "The Star",
-                "url": "https://www.thestar.com.my",
-                "country": "my"
-            },
-            "title": "New chapter for Penang Digital Library",
-            "url": "https://www.thestar.com.my/metro/metro-news/2026/11/26/new-chapter-for-penang-digital-library",
-            "urlToImage": "https://apicms.thestar.com.my/uploads/images/2026/11/26/4231595.jpg",
-            "publishedAt": "2026-11-25T16:00:00Z"
-        },
-        {
-            "source": {
-                "id": "b1fa63410571207862faad9daf9b4527",
-                "name": "Pittsburgh Tribune-Review",
-                "url": "https://triblive.com",
-                "country": "us"
-            },
-            "title": "Jonah Goldberg: The many, many problems with Jensen Huang’s return to Nvidia",
-            "url": "https://triblive.com/opinion/jonah-goldberg-the-many-many-problems-with-jensen-huangs-return-to-nvidia/",
-            "urlToImage": "https://assets-varnish.triblive.com/2026/11/10162385_web1_10158910-0c4e8e2d99e64904a872afc2ee472bf2.jpg",
-            "publishedAt": "2026-11-25T16:00:00Z"
-        },
-        {
-            "source": {
-                "id": "b683218c3952d77a76b7bda7512f2f6e",
-                "name": "WIRED",
-                "url": "https://www.wired.com",
-                "country": "us"
-            },
-            "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
-            "url": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
-            "urlToImage": "https://media.wired.com/photos/6b0548d39ef0144d4a117a16/191:100/w_1280,c_limit/GettyImages-1291069581.jpg",
-            "publishedAt": "2026-11-25T11:30:00Z"
-        },
-        {
-            "source": {
-                "id": "4c8b69bf547b577f84acbba5157b439c",
-                "name": "RTE.ie",
-                "url": "https://www.rte.ie",
-                "country": "ie"
-            },
-            "title": "EU plans €50 billion investment in AI, quantum computing",
-            "url": "https://www.rte.ie/news/business/2026/1125/1600600-eus-50-billion-investment-in-ai/",
-            "urlToImage": "https://www.rte.ie/images/002565cc-1600.jpg",
-            "publishedAt": "2026-11-25T10:52:52Z"
-        },
-        {
-            "source": {
-                "id": "fd3677545b80d5db7541de8e111d27ba",
-                "name": "Moneycontrol",
-                "url": "https://www.moneycontrol.com",
-                "country": "in"
-            },
-            "title": "Wipro wins finance transformation deal from BP, to absorb around 3,000 employees",
-            "url": "https://www.moneycontrol.com/news/business/information-technology/wipro-wins-finance-transformation-deal-from-bp-to-absorb-around-3-000-employees-14088899.html",
-            "urlToImage": "https://images.moneycontrol.com/static-mcnews/2026/08/20260813113113_wiprortr.png",
-            "publishedAt": "2026-11-25T10:47:47Z"
-        },
-        {
-            "source": {
-                "id": "9a9a0fb79c70bbf499d39baca94921ae",
-                "name": "Times of India",
-                "url": "https://timesofindia.indiatimes.com",
-                "country": "in"
-            },
-            "title": "CardAIology: Stroke risk to heart age, why ECG can now tell more than ever",
-            "url": "https://timesofindia.indiatimes.com/toi-plus/health/cardaiology-stroke-risk-to-heart-age-why-ecg-can-now-tell-more-than-ever/articleshow/136158072.cms",
-            "urlToImage": "https://static.toiimg.com/thumb/msid-136158108,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-            "publishedAt": "2026-11-25T10:43:00Z"
-        },
-        {
-            "source": {
-                "id": "5464668c1f0466950a0b2fab5249ec6c",
-                "name": "The Economic Times",
-                "url": "https://economictimes.indiatimes.com",
-                "country": "in"
-            },
-            "title": "From AI ambition to enterprise action: Key takeaways from ET’s AI Business Transformation Masterclass",
-            "url": "https://economictimes.indiatimes.com/industry/services/education/from-ai-ambition-to-enterprise-action-key-takeaways-from-ets-ai-business-transformation-masterclass/articleshow/136157930.cms",
-            "urlToImage": "https://img.etimg.com/thumb/msid-136158111,width-1200,height-900,imgsize-261660,overlay-economictimes/articleshow.jpg",
-            "publishedAt": "2026-11-25T10:42:00Z"
-        },
-        {
-            "source": {
-                "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
-                "name": "CNBC TV18",
-                "url": "https://www.cnbctv18.com",
-                "country": "in"
-            },
-            "title": "based BP's finance operations, 3,000 employees to move under deal",
-            "url": "https://www.cnbctv18.com/market/stocks/wipro-share-price-to-take-over-uk-based-bps-finance-operations-3000-employees-to-move-under-deal-20041206.htm",
-            "urlToImage": "https://images.cnbctv18.com/uploads/2026/07/codex-micro-3-2026-07-608ca1605c73dac71d500494071a1bd8.jpg?im=FitAndFill,width=1200,height=675",
-            "publishedAt": "2026-11-25T10:40:54Z"
-        },
-        {
-            "source": {
-                "id": "28bc60a23a7bf89e60f893506992a3fe",
-                "name": "Daily Excelsior",
-                "url": "https://www.dailyexcelsior.com",
-                "country": "in"
-            },
-            "title": "Artha Energy Resources rebrands as Adhvanik Energy, sharpens focus on AI",
-            "url": "https://www.dailyexcelsior.com/artha-energy-resources-rebrands-as-adhvanik-energy-sharpens-focus-on-ai-led-industrial-clean-energy/",
-            "urlToImage": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYWFjYTc5YmYwLWU4YmItMTFmMS05NjM3LTViY2YwYzFjMTk4YS5qcGc=",
-            "publishedAt": "2026-11-25T10:33:36Z"
-        },
-        {
-            "source": {
-                "id": "c73686fdf0e30639d57eddaf7a77236e",
-                "name": "India Today",
-                "url": "https://www.indiatoday.in",
-                "country": "in"
-            },
-            "title": "AI is changing IT jobs, but can employees afford to make mistakes?",
-            "url": "https://www.indiatoday.in/jobs/deep-dive/story/ai-upskilling-it-companies-psychological-safety-employees-educ-3046526-2026-11-25",
-            "urlToImage": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/ai-upskilling-has-a-workplace-problem-employees-may-be-scared-to-speak-up-252841774-16x9_0.png?VersionId=MFmCHpWhT8X_Er5CqWqtavD.FZP..FB1",
-            "publishedAt": "2026-11-25T10:31:13Z"
-        },
-        {
-            "source": {
-                "id": "1e30d944d63d9090db5a2c2e28a8772f",
-                "name": "The Star",
-                "url": "https://www.thestar.com.my",
-                "country": "my"
-            },
-            "title": "Retailers face rising AI cyberattack threat ahead of Black Friday, many uninsured",
-            "url": "https://www.thestar.com.my/tech/tech-news/2026/11/25/retailers-face-rising-ai-cyberattack-threat-ahead-of-black-friday-many-uninsured",
-            "urlToImage": "https://apicms.thestar.com.my/uploads/images/2026/11/25/4231219.jpg",
-            "publishedAt": "2026-11-25T10:27:00Z"
-        },
-        {
-            "source": {
-                "id": "f2ddccedc9e60d844e7a1045928cad48",
-                "name": "Lokmat Times",
-                "url": "https://www.lokmattimes.com",
-                "country": "in"
-            },
-            "title": "Iran Accuses US of Using AI in Deadly Attacks, Urges UN Oversight",
-            "url": "https://www.lokmattimes.com/international/iran-accuses-us-of-using-ai-in-deadly-attacks-urges-un-oversight-a001-w01/",
-            "urlToImage": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261125102441_202611.jpg",
-            "publishedAt": "2026-11-25T10:24:51Z"
-        },
-        {
-            "source": {
-                "id": "5464668c1f0466950a0b2fab5249ec6c",
-                "name": "The Economic Times",
-                "url": "https://economictimes.indiatimes.com",
-                "country": "in"
-            },
-            "title": "Eurozone bond yields fall as AI concerns trigger flight to safety",
-            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/eurozone-bond-yields-fall-as-ai-concerns-trigger-flight-to-safety/articleshow/136156495.cms",
-            "urlToImage": "https://img.etimg.com/thumb/msid-136156564,width-1200,height-900,imgsize-90624,overlay-etmarkets/articleshow.jpg",
-            "publishedAt": "2026-11-25T09:57:00Z"
-        },
-        {
-            "source": {
-                "id": "fd3677545b80d5db7541de8e111d27ba",
-                "name": "Moneycontrol",
-                "url": "https://www.moneycontrol.com",
-                "country": "in"
-            },
-            "title": "US intelligence agencies CIA, ODNI hit by apparent cyberattack: Report",
-            "url": "https://www.moneycontrol.com/world/us-intelligence-agencies-cia-odni-hit-by-mystery-cyberattack-report-article-14088293.html",
-            "urlToImage": "https://images.moneycontrol.com/static-mcnews/2025/07/20250721103044_6.jpg",
-            "publishedAt": "2026-11-25T01:30:55Z"
-        },
-        {
-            "source": {
-                "id": "85b540771682043e2a9f294068f5345b",
-                "name": "Breitbart News Network",
-                "url": "https://www.breitbart.com",
-                "country": "us"
-            },
-            "title": "Nolte: Tidal Music Service Bans All AI-Generated Music",
-            "url": "https://www.breitbart.com/entertainment/2026/11/24/nolte-tidal-music-service-bans-all-ai-generated-music/",
-            "urlToImage": "https://media.breitbart.com/media/2026/11/tidal-music-streaming-app-headphones-stockphoto-getty-640x335.jpg",
-            "publishedAt": "2026-11-25T01:28:17Z"
-        },
-        {
-            "source": {
-                "id": "f282f77e41f55d72f00fefcaccc92954",
-                "name": "ANI (Asian News International)",
-                "url": "https://www.aninews.in",
-                "country": "in"
-            },
-            "title": "India stresses human oversight in AI use during conflicts, flags risks of misuse at UN",
-            "url": "https://www.aninews.in/news/world/us/india-stresses-human-oversight-in-ai-use-during-conflicts-flags-risks-of-misuse-at-un20261125064412/",
-            "urlToImage": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261125011346-thumbnail-320x180-70.jpg",
-            "publishedAt": "2026-11-25T01:14:12Z"
-        },
-        {
-            "source": {
-                "id": "29e94cdd2d4f6a3ca7108bb0293087c6",
-                "name": "CNBC",
-                "url": "https://www.cnbc.com",
-                "country": "us"
-            },
-            "title": "Jensen Huang’s Nvidia return highlights U.S.-China AI talent race",
-            "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-            "urlToImage": "https://image.cnbcfm.com/api/v1/image/108558122-1795511350905-gettyimages-2294461110-vcg111665309671.jpeg?v=1795511418&w=1920&h=1080",
-            "publishedAt": "2026-11-25T00:57:45Z"
         }
     ]
 }
