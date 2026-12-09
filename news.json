@@ -1,6 +1,342 @@
 {
-    "lastUpdatedAt": "2026-12-09T07:34:03.368612Z",
+    "lastUpdatedAt": "2026-12-09T23:00:22.601113Z",
     "articles": [
+        {
+            "source": {
+                "id": "e3ea77287229069329f8a7580f62ec08",
+                "name": "ZDNet",
+                "url": "https://www.zdnet.com",
+                "country": "us"
+            },
+            "title": "4 skills security pros need now that AI rewrote all the job descriptions",
+            "url": "https://www.zdnet.com/business/ai-cybersecurity-pro-skills-needed-isc2-study/",
+            "urlToImage": "https://www.zdnet.com/wp-content/uploads/sites/3/tunnelcyberGettyImages-816332756.jpg",
+            "publishedAt": "2026-12-09T11:00:00Z"
+        },
+        {
+            "source": {
+                "id": "f5081afeaba654292dd91fffd29f9dd4",
+                "name": "The Globe and Mail",
+                "url": "https://www.theglobeandmail.com",
+                "country": "ca"
+            },
+            "title": "When biometrics and two-factor authentication fall short, how do you keep your money safe?",
+            "url": "https://www.theglobeandmail.com/investing/personal-finance/article-money-safe-biometrics-two-factor-id-cybersecurity-tips/",
+            "urlToImage": "https://www.theglobeandmail.com/resizer/v2/4CIVHZZG7JD4NOTQMKGAS65SDA.JPG?auth=bb969216005738c9a1d05a25149a8e56185c45170f1c48da94861f509082b43a&width=1200&height=800&quality=80&smart=true",
+            "publishedAt": "2026-12-09T11:00:00Z"
+        },
+        {
+            "source": {
+                "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
+                "name": "CNBC TV18",
+                "url": "https://www.cnbctv18.com",
+                "country": "in"
+            },
+            "title": "UN human rights chief urges AI regulation amid growing risk concerns",
+            "url": "https://www.cnbctv18.com/world/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns-20051472.htm",
+            "urlToImage": "https://images.cnbctv18.com/uploads/2026/12/volker-tuerk-un-2026-12-04f6ae88df1048c50ae1c569d98ab137.jpg?im=FitAndFill,width=1200,height=675",
+            "publishedAt": "2026-12-09T10:44:37Z"
+        },
+        {
+            "source": {
+                "id": "6fea3ee012f060c6309366516e8d00be",
+                "name": "News-Medical.net",
+                "url": "https://www.news-medical.net",
+                "country": "gb"
+            },
+            "title": "New AI model creates shared map of brain states across patients",
+            "url": "https://www.news-medical.net/news/20261209/New-AI-model-creates-shared-map-of-brain-states-across-patients.aspx",
+            "urlToImage": "https://www.news-medical.net/image-handler/picture/2016/3/Artificially_Colored_MRI_Scan_Of_Human_Brain-Daisy_Daisy_a8c5d8bbbf824bc8932308e30187510f-620x480.jpg",
+            "publishedAt": "2026-12-09T10:42:00Z"
+        },
+        {
+            "source": {
+                "id": "c73686fdf0e30639d57eddaf7a77236e",
+                "name": "India Today",
+                "url": "https://www.indiatoday.in",
+                "country": "in"
+            },
+            "title": "Money, memes and match days: What Indians searched for on Google in 2026",
+            "url": "https://www.indiatoday.in/trending-news/story/money-memes-and-match-days-what-indians-searched-for-on-google-in-2026-3057657-2026-12-09",
+            "urlToImage": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/google-094035795-16x9_0.jpg?VersionId=rCrL902zELQLgV4Y48NKXeyRCyVmR.f_",
+            "publishedAt": "2026-12-09T10:40:45Z"
+        },
+        {
+            "source": {
+                "id": "a7ae5ecb2b2c41a3addf1d2e51ceb032",
+                "name": "Firstpost",
+                "url": "https://www.firstpost.com",
+                "country": "in"
+            },
+            "title": "Can AI-powered devices replace instant cameras? Fujifilm explains why Instax still matters",
+            "url": "https://www.firstpost.com/tech/can-ai-powered-devices-replace-instant-cameras-fujifilm-explains-why-instax-still-matters-14065460.html",
+            "urlToImage": "https://images.firstpost.com/uploads/2026/12/6-2026-12-9127a069b90ec0b93ea45669d21e2211-1200x675.jpg?im=FitAndFill,width=1200,height=675",
+            "publishedAt": "2026-12-09T10:33:00Z"
+        },
+        {
+            "source": {
+                "id": "72ea416416ab0eec8fe687d6262961e8",
+                "name": "Finbold",
+                "url": "https://finbold.com",
+                "country": "bg"
+            },
+            "title": "AI sets SpaceX stock price for Q1 2027",
+            "url": "https://finbold.com/ai-sets-spacex-stock-price-for-q1-2027/",
+            "urlToImage": "https://finbold.com/cdn-cgi/image/format=auto,quality=90,width=1600,height=900,fit=cover/https://assets.finbold.com/uploads/2026/12/ai-sets-spacex-stock-price-for-q1-2027-380ed5.jpg",
+            "publishedAt": "2026-12-09T10:27:56Z"
+        },
+        {
+            "source": {
+                "id": "76a2f820b104591b97fed1b0932cec38",
+                "name": "Business Today",
+                "url": "https://www.businesstoday.in",
+                "country": "in"
+            },
+            "title": "OpenAI plans paid cybersecurity service to expose vulnerabilities in connected devices: All details",
+            "url": "https://www.businesstoday.in/technology/story/openai-gpt-6-2-cyber-binary-scanning-service-firmware-vulnerabilities-572159-2026-12-09",
+            "urlToImage": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b192b7bb81e1-openai--cybersecurity-092042736-16x9.jpg",
+            "publishedAt": "2026-12-09T10:24:51Z"
+        },
+        {
+            "source": {
+                "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
+                "name": "Devdiscourse",
+                "url": "https://www.devdiscourse.com",
+                "country": "in"
+            },
+            "title": "Qualysec Technologies Achieves CERT-In Empanelment, Expands Cybersecurity Opportunities Across India's Government and Enterprise Sectors",
+            "url": "https://www.devdiscourse.com/article/business/4018840-qualysec-technologies-achieves-cert-in-empanelment-expands-cybersecurity-opportunities-across-indias-government-and-enterp",
+            "urlToImage": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/09_12_2026_15_44_53_0682538.jpeg&width=920&format=jpeg",
+            "publishedAt": "2026-12-09T10:14:56Z"
+        },
+        {
+            "source": {
+                "id": "458ddf355ab77631d3eb3dd84a0351b4",
+                "name": "Business Insider",
+                "url": "https://www.businessinsider.com",
+                "country": "us"
+            },
+            "title": "Reformed Cybercriminal Shares 4 Basic Cybersecurity Tips",
+            "url": "https://www.businessinsider.com/reformed-cybercriminal-shares-basic-everyday-cybersecurity-tips-2026-12",
+            "urlToImage": "https://i.insider.com/6b18630905ebedb9d388a0f8?width=1200&format=jpeg",
+            "publishedAt": "2026-12-09T10:09:01Z"
+        },
+        {
+            "source": {
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
+                "country": "in"
+            },
+            "title": "UN human rights chief urges AI regulation amid growing risk concerns",
+            "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns/articleshow/136588022.cms",
+            "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-2566555,resizemode-75,msid-136588022/tech/artificial-intelligence/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns.jpg",
+            "publishedAt": "2026-12-09T09:54:15Z"
+        },
+        {
+            "source": {
+                "id": "f2ddccedc9e60d844e7a1045928cad48",
+                "name": "Lokmat Times",
+                "url": "https://www.lokmattimes.com",
+                "country": "in"
+            },
+            "title": "OP Jindal Global University convenes global leaders from 60+ countries to shape sustainable future in age of AI",
+            "url": "https://www.lokmattimes.com/national/op-jindal-global-university-convenes-global-leaders-from-60-countries-to-shape-sustainable-future-in-age-of-ai-a001-w02/",
+            "urlToImage": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/202612094040492_202612.jpg",
+            "publishedAt": "2026-12-09T09:52:59Z"
+        },
+        {
+            "source": {
+                "id": "3d24c816061d69b2e23b8583aed9b447",
+                "name": "Euronews",
+                "url": "https://www.euronews.com",
+                "country": "fr"
+            },
+            "title": "Cybersecurity concerns: Anthropic bans the use of Claude to break encryption",
+            "url": "https://www.euronews.com/2026/12/09/cybersecurity-concerns-anthropic-bans-the-use-of-claude-to-break-encryption",
+            "urlToImage": "https://images.euronews.com/articles/stories/10/02/65/98/1200x675_cmsv2_d6ac27d6-f0ee-575c-aec5-dfb98bff0c9a-10026598.jpg",
+            "publishedAt": "2026-12-09T09:48:18Z"
+        },
+        {
+            "source": {
+                "id": "f2ddccedc9e60d844e7a1045928cad48",
+                "name": "Lokmat Times",
+                "url": "https://www.lokmattimes.com",
+                "country": "in"
+            },
+            "title": "Blue Cloud Launches BharathEdgeAI Sovereign AI Stack for Governments and Enterprises",
+            "url": "https://www.lokmattimes.com/business/blue-cloud-launches-bharathedgeai-sovereign-ai-stack-for-governments-and-enterprises-a001-w01/",
+            "urlToImage": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261209094253_202612.jpg",
+            "publishedAt": "2026-12-09T09:43:15Z"
+        },
+        {
+            "source": {
+                "id": "c5725557f39c24c8b029ee39900a8406",
+                "name": "The Tribune",
+                "url": "https://www.tribuneindia.com",
+                "country": "in"
+            },
+            "title": "AI Astrology vs Human Astrologers: Why All India Institute of Occult Science Believes Human Interpretation Still Matters",
+            "url": "https://www.tribuneindia.com/news/business/ai-astrology-vs-human-astrologers-why-all-india-institute-of-occult-science-believes-human-interpretation-still-matters/",
+            "urlToImage": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTMyZTNmOGEwLWYzYjQtMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
+            "publishedAt": "2026-12-09T09:37:43Z"
+        },
+        {
+            "source": {
+                "id": "f2ddccedc9e60d844e7a1045928cad48",
+                "name": "Lokmat Times",
+                "url": "https://www.lokmattimes.com",
+                "country": "in"
+            },
+            "title": "AI Astrology vs Human Astrologers: Why Human Interpretation Still Matters",
+            "url": "https://www.lokmattimes.com/business/ai-astrology-vs-human-astrologers-why-human-interpretation-still-matters-a001-w01/",
+            "urlToImage": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261209091628_202612.jpg",
+            "publishedAt": "2026-12-09T09:33:32Z"
+        },
+        {
+            "source": {
+                "id": "3bd4bd306c42647825fa42989624c036",
+                "name": "Livemint",
+                "url": "https://www.livemint.com",
+                "country": "in"
+            },
+            "title": "Saksoft share price jumps 10%, rallies 39% in a week amid cybersecurity buzz: What lies ahead? Target price, stop-loss",
+            "url": "https://www.livemint.com/market/stock-market-news/saksoft-share-price-jumps-10-rallies-39-in-a-week-amid-cybersecurity-buzz-what-lies-ahead-target-price-stoploss-11796806391892.html",
+            "urlToImage": "https://www.livemint.com/lm-img/img/2026/12/09/1600x900/logo/Saksoft_Cybersecurity_Stock_Rally_1796807079564_1q9H_1796807084659_ZxnK_71d91ac2-ec92-4cc4-bd41-ef66d85f5d43_vXy1.png",
+            "publishedAt": "2026-12-09T09:14:09Z"
+        },
+        {
+            "source": {
+                "id": "1e30d944d63d9090db5a2c2e28a8772f",
+                "name": "The Star",
+                "url": "https://www.thestar.com.my",
+                "country": "my"
+            },
+            "title": "UK launches cybersecurity plan as AI risks grow",
+            "url": "https://www.thestar.com.my/tech/tech-news/2026/12/09/uk-launches-cybersecurity-plan-as-ai-risks-grow",
+            "urlToImage": "https://apicms.thestar.com.my/uploads/images/2026/12/09/4254100.jpg",
+            "publishedAt": "2026-12-09T09:00:00Z"
+        },
+        {
+            "source": {
+                "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
+                "name": "Devdiscourse",
+                "url": "https://www.devdiscourse.com",
+                "country": "in"
+            },
+            "title": "Qualysec Technologies Achieves CERT-In Empanelment, Expands Cybersecurity Opportunities Across India's Government and Enterprise Sectors",
+            "url": "https://www.devdiscourse.com/article/business/4018774-qualysec-technologies-achieves-cert-in-empanelment-expands-cybersecurity-opportunities-across-indias-government-and-enterp",
+            "urlToImage": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/09_12_2026_13_52_54_1828849.jpeg&width=920&format=jpeg",
+            "publishedAt": "2026-12-09T08:22:57Z"
+        },
+        {
+            "source": {
+                "id": "c5725557f39c24c8b029ee39900a8406",
+                "name": "The Tribune",
+                "url": "https://www.tribuneindia.com",
+                "country": "in"
+            },
+            "title": "In Empanelment, Expands Cybersecurity Opportunities Across India's Government and Enterprise Sectors",
+            "url": "https://www.tribuneindia.com/news/business/qualysec-technologies-achieves-cert-in-empanelment-expands-cybersecurity-opportunities-across-indias-government-and-enterprise-sectors/",
+            "urlToImage": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWIxNmM2NjkwLWYzYTktMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
+            "publishedAt": "2026-12-09T08:22:30Z"
+        },
+        {
+            "source": {
+                "id": "b76d069607ae6330d5f65a02c543a320",
+                "name": "Outlook India",
+                "url": "https://www.outlookindia.com",
+                "country": "in"
+            },
+            "title": "Neuralese Explained: Microsoft Warns Of AI Agents, Artificial Intelligence Risks, AI Safety And Autonomous AI Systems",
+            "url": "https://www.outlookindia.com/international/neuralese-and-the-future-of-ai-safety-brad-smith-warns-of-risks-to-human-oversight",
+            "urlToImage": "https://cf-images.assettype.com/outlookindia/2026-12-09/557x2dqv/HZCmyhiXoAA0Uuc.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+            "publishedAt": "2026-12-09T05:40:29Z"
+        },
+        {
+            "source": {
+                "id": "263578fdccd92a76494cd34055806fcc",
+                "name": "Phys.org",
+                "url": "https://phys.org",
+                "country": "gb"
+            },
+            "title": "How scholars are using computing to study literature and history",
+            "url": "https://phys.org/news/2026-12-scholars-literature-history.html",
+            "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/computing-and-books.jpg",
+            "publishedAt": "2026-12-09T01:20:01Z"
+        },
+        {
+            "source": {
+                "name": "business-standard"
+            },
+            "title": "AI safety in 2026: Rogue agents, cyber threats, and push for regulations",
+            "url": "https://www.business-standard.com/technology/tech-news/ai-safety-2026-rogue-agents-cyber-threats-regulation-push-126120900762_1.html",
+            "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-07/06/full/1783328521-9283.jpg",
+            "publishedAt": "2026-12-09 10:59:52"
+        },
+        {
+            "source": {
+                "name": "computerweekly"
+            },
+            "title": "UK government shares draft goals for new GCSE computing curriculum",
+            "url": "https://www.computerweekly.com/news/366655711/UK-government-shares-draft-goals-for-new-GCSE-computing-curriculum",
+            "urlToImage": "https://cdn.ttgtmedia.com/visuals/ComputerWeekly/Hero%20Images/online-learning-training-school-3-adobe.jpeg",
+            "publishedAt": "2026-12-09 09:30:00"
+        },
+        {
+            "source": {
+                "name": "infotechlead"
+            },
+            "title": "Enterprise SSD Market Revenue Surges 48.2% to $55.69 Billion: Samsung, SK Hynix, Micron and Rivals Accelerate AI Storage Strategies",
+            "url": "https://infotechlead.com/networking/enterprise-ssd-market-share-ai-storage-vendor-strategies-2026-100135",
+            "urlToImage": "https://infotechlead.com/wp-content/uploads/2026/12/Global-enterprise-SSD-market-share-and-revenue-in-Q3-2026.jpg",
+            "publishedAt": "2026-12-09 07:01:40"
+        },
+        {
+            "source": {
+                "name": "moneycontrol"
+            },
+            "title": "Your degree may not be enough to get jobs anymore; here's how AI skills are rewriting India's hiring rules",
+            "url": "https://www.moneycontrol.com/education/your-degree-may-not-be-enough-to-get-jobs-anymore-here-s-how-ai-skills-are-rewriting-india-s-hiring-rules-article-14099497.html",
+            "urlToImage": "https://images.moneycontrol.com/static-mcnews/2026/12/20261209054018_degree.png",
+            "publishedAt": "2026-12-09 05:40:48"
+        },
+        {
+            "source": {
+                "name": "springer"
+            },
+            "title": "scTrans-SVD: dual-view learning with a low-rank representation for label-limited cell type annotation in single-cell transcriptomics",
+            "url": "https://link.springer.com/article/10.1186/s13040-026-00602-9",
+            "urlToImage": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1186%2Fs13040-026-00602-9/MediaObjects/13040_2026_602_Fig1_HTML.png",
+            "publishedAt": "2026-12-09 00:00:00"
+        },
+        {
+            "source": {
+                "name": "ibm"
+            },
+            "title": "How L’Oréal scales financial planning across 150 countries with IBM",
+            "url": "https://www.ibm.com/new/product-blog/how-loreal-scales-financial-planning-across-150-countries-with-ibm",
+            "urlToImage": "https://www.ibm.com/content/dam/worldwide-content/creative-assets/s-migr/ul/image/ibm-produced/2026-oct/IBM_AIOM_DATA_SH020_LIFT_v001_12K.png/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg",
+            "publishedAt": "2026-12-09 00:00:00"
+        },
+        {
+            "source": {
+                "name": "springer"
+            },
+            "title": "Integrated blockchain-federated learning framework for IOT security",
+            "url": "https://link.springer.com/article/10.1186/s13677-026-00981-8",
+            "urlToImage": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1186%2Fs13677-026-00981-8/MediaObjects/13677_2026_981_Fig1_HTML.png",
+            "publishedAt": "2026-12-09 00:00:00"
+        },
+        {
+            "source": {
+                "name": "oreilly"
+            },
+            "title": "Reclaiming Our Freedom in the AI Era",
+            "url": "https://www.oreilly.com/radar/?p=20450",
+            "urlToImage": "https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/Reclaiming-our-freedom-in-the-AI-era.png",
+            "publishedAt": "2026-12-09 00:00:00"
+        },
         {
             "source": {
                 "id": "0a4c92a1a91d0994627a96e134064d69",
@@ -123,6 +459,54 @@
         },
         {
             "source": {
+                "id": "eba2f6a49db29efc8343807ba675665f",
+                "name": "NewsBytes",
+                "url": "https://www.newsbytesapp.com",
+                "country": "in"
+            },
+            "title": "Anthropic hires researchers for Claude AI, ₹4.5cr to ₹7.65cr yearly",
+            "url": "https://www.newsbytesapp.com/news/business/anthropic-hires-researchers-for-claude-ai-rs45cr-to-rs765cr-yearly/tldr",
+            "urlToImage": "https://i.cdn.newsbytesapp.com/images/l144_7111796746392.jpg",
+            "publishedAt": "2026-12-08T16:14:14Z"
+        },
+        {
+            "source": {
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
+                "country": "in"
+            },
+            "title": "Anthropic announces Rs 7.6 crore salary for Python, machine learning experts: Claude maker is hiring for research roles and willing to sponsor work visas too; check details",
+            "url": "https://economictimes.indiatimes.com/news/new-updates/anthropic-announces-rs-7-6-crore-salary-for-python-machine-learning-experts-claude-maker-is-hiring-for-research-roles-and-willing-to-sponsor-work-visas-too-check-details/articleshow/136566318.cms",
+            "urlToImage": "https://img.etimg.com/thumb/msid-136566787,width-1200,height-900,imgsize-195486,overlay-economictimes/articleshow.jpg",
+            "publishedAt": "2026-12-08T15:48:00Z"
+        },
+        {
+            "source": {
+                "id": "263578fdccd92a76494cd34055806fcc",
+                "name": "Phys.org",
+                "url": "https://phys.org",
+                "country": "gb"
+            },
+            "title": "Mother-of-pearl gives colorful clues to its origin",
+            "url": "https://phys.org/news/2026-12-mother-pearl-clues.html",
+            "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/mother-of-pearl-gives.jpg",
+            "publishedAt": "2026-12-08T13:40:01Z"
+        },
+        {
+            "source": {
+                "id": "eba2f6a49db29efc8343807ba675665f",
+                "name": "NewsBytes",
+                "url": "https://www.newsbytesapp.com",
+                "country": "in"
+            },
+            "title": "Inco AI raises $45 million to speed machine learning tasks",
+            "url": "https://www.newsbytesapp.com/news/science/inco-ai-raises-45-million-to-speed-machine-learning-tasks/tldr",
+            "urlToImage": "https://i.cdn.newsbytesapp.com/images/l144_2251796729483.jpg",
+            "publishedAt": "2026-12-08T11:34:00Z"
+        },
+        {
+            "source": {
                 "id": "ab5c2ecaa19b1c4aaa371bd0c44b032c",
                 "name": "The News International",
                 "url": "https://www.thenews.com.pk",
@@ -132,6 +516,18 @@
             "url": "https://www.thenews.com.pk/latest/1426853-eu-plans-further-ai-cloud-services-scrutiny-under-dma",
             "urlToImage": "https://www.thenews.com.pk/assets/uploads/2026-12-08/1426853_034638_updates.jpg",
             "publishedAt": "2026-12-08T10:46:00Z"
+        },
+        {
+            "source": {
+                "id": "21468bec836de1ebb209ff6f78fbfe3e",
+                "name": "Hindustan Times",
+                "url": "https://www.hindustantimes.com",
+                "country": "in"
+            },
+            "title": "IIM Nagpur launches blended MBA program in Data Science and Management for working professionals",
+            "url": "https://www.hindustantimes.com/education/admissions/iim-indore-launches-blended-mba-program-in-data-science-and-management-for-working-professionals-101796726557639.html",
+            "urlToImage": "https://www.hindustantimes.com/ht-img/img/2026/12/08/1600x900/logo/IIM_Nagpur_campus_image_1796726685311_yqMI_1796726700444_l7BD_33a59d85-8053-4d09-afc4-9df02d8a763c_Ck2f.jpeg",
+            "publishedAt": "2026-12-08T10:45:38Z"
         },
         {
             "source": {
@@ -240,6 +636,51 @@
             "url": "https://economictimes.indiatimes.com/news/india/last-9-ftas-to-add-60-tn-gdp-goyal-urges-to-turn-ftas-into-opportunities-at-iift-convocation/videoshow/136555269.cms",
             "urlToImage": "https://img.etimg.com/thumb/msid-136555269,width-1200,height-900,overlay-economictimes/news/india/last-9-ftas-to-add-60-tn-gdp-goyal-urges-to-turn-ftas-into-opportunities-at-iift-convocation.jpg",
             "publishedAt": "2026-12-08T09:26:00Z"
+        },
+        {
+            "source": {
+                "id": "bc002b453215c04fa081a97f2c6679b9",
+                "name": "The Hacker News",
+                "url": "https://thehackernews.com",
+                "country": "us"
+            },
+            "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+            "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+            "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1700-nu-rw-lo-l85-e365/whatsapp-scam.png",
+            "publishedAt": "2026-12-08T07:44:00Z"
+        },
+        {
+            "source": {
+                "id": "6a3aad3dbb44ac873f72b594aaea22c4",
+                "name": "The Indian Express",
+                "url": "https://indianexpress.com",
+                "country": "in"
+            },
+            "title": "IIM Nagpur launches blended MBA in Data Science and Management for professionals",
+            "url": "https://indianexpress.com/article/education/iim-nagpur-launches-blended-mba-in-data-science-and-management-for-professionals-10996324/",
+            "urlToImage": "https://images.indianexpress.com/2026/12/IIM-Nagpur-campus-image.jpeg",
+            "publishedAt": "2026-12-08T06:20:43Z"
+        },
+        {
+            "source": {
+                "id": "9a9a0fb79c70bbf499d39baca94921ae",
+                "name": "Times of India",
+                "url": "https://timesofindia.indiatimes.com",
+                "country": "in"
+            },
+            "title": "old Bhopal student who reportedly taught himself coding and machine learning using online resources and won first place in the under",
+            "url": "https://timesofindia.indiatimes.com/life-style/people/meet-siddhant-nikhra-the-12-year-old-bhopal-student-who-reportedly-taught-himself-coding-and-machine-learning-using-online-resources-and-won-first-place-in-the-under-13-beginners-category-of-an-ai-contest-in-russia/articleshow/136519833.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/msid-136520037,width-1280,height-720,imgsize-459931,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "publishedAt": "2026-12-08T00:30:00Z"
+        },
+        {
+            "source": {
+                "name": "psychologytoday"
+            },
+            "title": "New AI Tool Spots Deepfakes Rapidly With Light",
+            "url": "https://www.psychologytoday.com/us/blog/the-future-brain/202612/new-ai-tool-spots-deepfakes-rapidly-with-light",
+            "urlToImage": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/pic10561.jpg?itok=7xNXawli",
+            "publishedAt": "2026-12-08 23:38:39"
         },
         {
             "source": {
@@ -504,6 +945,42 @@
             "url": "https://news.bloombergtax.com/daily-tax-report/billion-dollar-chipmaker-tax-credit-nears-year-end-expiration",
             "urlToImage": "https://news-api.bloombergtax.com/v1/resize-image?url=https%3A%2F%2Fbloomberg-bna-brightspot.s3.us-east-1.amazonaws.com%2F04%2Fb1%2F077bb06e4a35ba0fb560a6377c82%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2308307770&width=1200&height=630&fit=cover&removeAnimation=true&crop=4016x1548%2B0%2B384",
             "publishedAt": "2026-12-07T21:25:00Z"
+        },
+        {
+            "source": {
+                "id": "7eeaf9a839918543cc708f2d331c3be4",
+                "name": "Free Press Journal",
+                "url": "https://www.freepressjournal.in",
+                "country": "in"
+            },
+            "title": "BMC Proposes ₹37 Crore AI-Powered Redevelopment Portal To Streamline Permissions, Track Construction Progress And Improve Transparency",
+            "url": "https://www.freepressjournal.in/mumbai/bmc-proposes-37-crore-ai-powered-redevelopment-portal-to-streamline-permissions-track-construction-progress-and-improve-transparency",
+            "urlToImage": "https://media.assettype.com/freepressjournal/2023-05/eee7e64e-82e8-4ab5-a9dd-f5695b197eb8/BMC_building.jpg",
+            "publishedAt": "2026-12-07T20:02:55Z"
+        },
+        {
+            "source": {
+                "id": "839b9d172147498877bab641815b0631",
+                "name": "Entrepreneur",
+                "url": "https://www.entrepreneur.com",
+                "country": "us"
+            },
+            "title": "Why I Fired Half Our Market (And Our Best Clients Thanked Us)",
+            "url": "https://www.entrepreneur.com/building-a-business/why-i-stopped-trying-to-serve-everyone-and-tripled-the-business",
+            "urlToImage": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/triple-business-stop-trying-to-serve-everyone-1226_g2307308516.jpg",
+            "publishedAt": "2026-12-07T15:45:00Z"
+        },
+        {
+            "source": {
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
+                "country": "in"
+            },
+            "title": "From data to decisions: Why business leaders need to understand analytics and AI",
+            "url": "https://economictimes.indiatimes.com/industry/services/education/from-data-to-decisions-why-business-leaders-need-to-understand-analytics-and-ai/articleshow/136531713.cms",
+            "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-69195,resizemode-75,msid-136531713/industry/services/education/from-data-to-decisions-why-business-leaders-need-to-understand-analytics-and-ai.jpg",
+            "publishedAt": "2026-12-07T13:48:54Z"
         },
         {
             "source": {
@@ -810,6 +1287,30 @@
             "url": "https://techbullion.com/the-future-of-ai-video-generation-how-seedance-3-0-is-transforming-digital-content-creation/",
             "urlToImage": "https://techbullion.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-06-at-11.01.22-AM.jpeg",
             "publishedAt": "2026-12-06T19:23:01Z"
+        },
+        {
+            "source": {
+                "id": "95a96a1867c4dac6f720e9d08d4c1b96",
+                "name": "New York Post",
+                "url": "https://nypost.com",
+                "country": "us"
+            },
+            "title": "Stanford student accused of raping drunk girl has charges upgraded",
+            "url": "https://nypost.com/2026/12/06/us-news/stanford-student-accused-of-raping-drunk-girl-has-charges-upgraded/",
+            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151225927.jpg?quality=75&strip=all&w=1200",
+            "publishedAt": "2026-12-06T18:39:28Z"
+        },
+        {
+            "source": {
+                "id": "1372a9fd77f0fff4a3c189f9c23179cd",
+                "name": "The Daily Star",
+                "url": "https://www.thedailystar.net",
+                "country": "bd"
+            },
+            "title": "Dhaka University plans AI, data science and sports science departments",
+            "url": "https://www.thedailystar.net/news/education/news/dhaka-university-plans-ai-data-science-and-sports-science-departments-4354921",
+            "urlToImage": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-10/Dhaka_University_DU_Star.jpg",
+            "publishedAt": "2026-12-06T18:10:00Z"
         },
         {
             "source": {
@@ -1773,6 +2274,18 @@
         },
         {
             "source": {
+                "id": "28bc60a23a7bf89e60f893506992a3fe",
+                "name": "Daily Excelsior",
+                "url": "https://www.dailyexcelsior.com",
+                "country": "in"
+            },
+            "title": "SMVDU hosts workshop on ‘R Software & Exploratory Data Analysis for Data Science’",
+            "url": "https://www.dailyexcelsior.com/smvdu-hosts-workshop-on-r-software-exploratory-data-analysis-for-data-science/",
+            "urlToImage": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYWJmZDJjNDMwLWYwMzUtMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+            "publishedAt": "2026-12-04T22:54:50Z"
+        },
+        {
+            "source": {
                 "id": "9b153bd4f54b13f67b1b831d646a1548",
                 "name": "Deccan Herald",
                 "url": "https://www.deccanherald.com",
@@ -2559,6 +3072,30 @@
         },
         {
             "source": {
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
+                "country": "in"
+            },
+            "title": "AI skills for business leaders: Inside IIMBx AI for Managers certificate programme",
+            "url": "https://economictimes.indiatimes.com/industry/services/education/ai-skills-for-business-leaders-inside-iimbx-ai-for-managers-certificate-programme/articleshow/136414106.cms",
+            "urlToImage": "https://img.etimg.com/thumb/msid-136414162,width-1200,height-900,imgsize-144082,overlay-economictimes/articleshow.jpg",
+            "publishedAt": "2026-12-03T10:45:00Z"
+        },
+        {
+            "source": {
+                "id": "7daf04fa6272ed0a29583b211dcfe1d4",
+                "name": "NDTV.com",
+                "url": "https://www.ndtv.com",
+                "country": "in"
+            },
+            "title": "IIT Roorkee Placement Day 1: 363 Offers, Amazon, Nvidia Among Top Recruiters",
+            "url": "https://www.ndtv.com/education/iit-roorkee-placement-day-1-363-offers-amazon-nvidia-among-top-recruiters-12411078",
+            "urlToImage": "https://c.ndtvimg.com/2026-12/1os5nmuin_iit-roorkee_625x300_03_December_26.jpeg",
+            "publishedAt": "2026-12-03T07:10:43Z"
+        },
+        {
+            "source": {
                 "name": "nynewscast"
             },
             "title": "PixelWerks™and AWS Collaborate to Establish the Luxury Personal Mobility Category",
@@ -2691,6 +3228,18 @@
         },
         {
             "source": {
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
+                "country": "in"
+            },
+            "title": "Coders down, Traders up: IIT placements show how AI is changing recruiter preferences",
+            "url": "https://economictimes.indiatimes.com/news/new-updates/coders-down-traders-up-iit-placements-show-how-ai-is-changing-recruiter-preferences/articleshow/136371065.cms",
+            "urlToImage": "https://img.etimg.com/thumb/msid-136371230,width-1200,height-900,imgsize-147334,overlay-economictimes/articleshow.jpg",
+            "publishedAt": "2026-12-02T11:11:00Z"
+        },
+        {
+            "source": {
                 "id": "a7ae5ecb2b2c41a3addf1d2e51ceb032",
                 "name": "Firstpost",
                 "url": "https://www.firstpost.com",
@@ -2736,531 +3285,6 @@
             "url": "https://timesofindia.indiatimes.com/business/india-business/roai-takes-centre-stage-in-boardrooms-as-ai-spending-faces-litmus-test/articleshow/136369157.cms",
             "urlToImage": "https://static.toiimg.com/thumb/msid-136369220,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
             "publishedAt": "2026-12-02T10:13:00Z"
-        },
-        {
-            "source": {
-                "id": "ed23d65928efaec6669dd2212a773d9f",
-                "name": "EUROPE SAYS",
-                "url": "https://www.europesays.com",
-                "country": "us"
-            },
-            "title": "AI Detects DNA Repair Defects Across Cancers",
-            "url": "https://www.europesays.com/3415721/",
-            "urlToImage": "https://www.europesays.com/wp-content/uploads/2026/12/1796204588.jpeg",
-            "publishedAt": "2026-12-02T09:43:06Z"
-        },
-        {
-            "source": {
-                "id": "3bd4bd306c42647825fa42989624c036",
-                "name": "Livemint",
-                "url": "https://www.livemint.com",
-                "country": "in"
-            },
-            "title": "FICCI chief says wages catching up with profits as hiring picks up",
-            "url": "https://www.livemint.com/industry/ficci-chief-says-wages-catching-up-with-profits-as-hiring-picks-up-11796195759017.html",
-            "urlToImage": "https://www.livemint.com/lm-img/img/2026/12/02/1600x900/logo/vs_1796203498310_Q24C_1796203507279_vCS6_a885042b-2cfd-437a-88cd-eefc3b48e284_14Py.jpg",
-            "publishedAt": "2026-12-02T09:31:03Z"
-        },
-        {
-            "source": {
-                "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
-                "name": "CNBC TV18",
-                "url": "https://www.cnbctv18.com",
-                "country": "in"
-            },
-            "title": "From buying a policy to filing a claim: How AI is changing your insurance experience",
-            "url": "https://www.cnbctv18.com/personal-finance/from-buying-policy-to-filing-claim-how-ai-changing-insurance-experience-20046446.htm",
-            "urlToImage": "https://images.cnbctv18.com/uploads/2026/12/image-2026-12-f0a2455a9aaaf678feb2063e191956bd.jpg?im=FitAndFill,width=1200,height=675",
-            "publishedAt": "2026-12-02T09:24:46Z"
-        },
-        {
-            "source": {
-                "id": "76a2f820b104591b97fed1b0932cec38",
-                "name": "Business Today",
-                "url": "https://www.businesstoday.in",
-                "country": "in"
-            },
-            "title": "Abbott India gets Buy call from ICICI Securities with 22% upside; check stock reaction",
-            "url": "https://www.businesstoday.in/markets/stocks/story/abbott-india-gets-buy-call-from-icici-securities-with-22-upside-check-stock-reaction-570736-2026-12-02",
-            "urlToImage": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b0fe1a7dba65-abbott-india-shares-fell-to-a-low-of-rs-27-34735-on-wednesday--down-146-from-their-previous-close-021518705-16x9.png",
-            "publishedAt": "2026-12-02T09:23:20Z"
-        },
-        {
-            "source": {
-                "name": "pcquest"
-            },
-            "title": "AWS re:Invent 2026: The next AI battle is over execution, not intelligence",
-            "url": "https://www.pcquest.com/artificial-intelligence/aws-reinvent-2026-12860111",
-            "urlToImage": "https://img-cdn.publive.online/pcq/media/media_files/2026/12/02/aws-re_invent-ai-chip-showcase-2026-12-02-17-07-38.png",
-            "publishedAt": "2026-12-02 11:38:55"
-        },
-        {
-            "source": {
-                "name": "news18"
-            },
-            "title": "Why China's AI Founders Are Fleeing To Singapore; Is India Losing Out On A Big Opportunity?",
-            "url": "https://www.news18.com/explainers/why-chinas-ai-founders-are-fleeing-to-singapore-is-india-losing-out-on-a-big-opportunity-shil-ws-l-10449889.html",
-            "urlToImage": "https://images.news18.com/ibnlive/uploads/2026/12/Singapore-AI-talent-2026-12-0cd2b52a419835b287bae33cdbd04f95-1200x800.png",
-            "publishedAt": "2026-12-02 11:24:17"
-        },
-        {
-            "source": {
-                "name": "nynewscast"
-            },
-            "title": "AI Data Center Market: The USD 133.51 Billion Opportunity Powering the Next Era of Enterprise AI Transformation| Fortune Business Insights™",
-            "url": "https://nynewscast.com/ai-data-center-market-the-usd-133-51-billion-opportunity-powering-the-next-era-of-enterprise-ai-transformation-fortune-business-insights-314892/",
-            "urlToImage": "https://nynewscast.com/wp-content/uploads/2026/12/Fortune-Business-Insights-Logo-1-scaled.jpg",
-            "publishedAt": "2026-12-02 10:01:00"
-        },
-        {
-            "source": {
-                "name": "nynewsly"
-            },
-            "title": "AI Data Center Market: The USD 133.51 Billion Opportunity Powering the Next Era of Enterprise AI Transformation| Fortune Business Insights™",
-            "url": "https://nynewsly.com/ai-data-center-market-the-usd-133-51-billion-opportunity-powering-the-next-era-of-enterprise-ai-transformation-fortune-business-insights/70846/",
-            "urlToImage": "https://nynewsly.com/wp-content/themes/publisher/images/default-thumb/large.png",
-            "publishedAt": "2026-12-02 10:01:00"
-        },
-        {
-            "source": {
-                "name": "cision"
-            },
-            "title": "AI Data Center Market: The USD 133.51 Billion Opportunity Powering the Next Era of Enterprise AI Transformation| Fortune Business Insights™",
-            "url": "https://www.prnewswire.com/news-releases/ai-data-center-market-the-usd-133-51-billion-opportunity-powering-the-next-era-of-enterprise-ai-transformation-fortune-business-insights-302955243.html",
-            "urlToImage": "https://mmx.prnewswire.com/media/MS1169085/Fortune-Business-Insights-Logo.jpg?id=OA3107651&p=original",
-            "publishedAt": "2026-12-02 10:01:00"
-        },
-        {
-            "source": {
-                "name": "techrseries"
-            },
-            "title": "Workforce Entropy HRtech: Understanding How Organizational Knowledge And Capability Decay Over Time?",
-            "url": "https://techrseries.com/featured/workforce-entropy-hrtech-understanding-how-organizational-knowledge-and-capability-decay-over-time/",
-            "urlToImage": "https://techrseries.com/wp-content/uploads/2026/12/Workforce-Entropy-HRtech-Understanding-how-organizational-knowledge-and-capability-decay-over-time-5.png",
-            "publishedAt": "2026-12-02 07:21:34"
-        },
-        {
-            "source": {
-                "name": "aithority"
-            },
-            "title": "Spatial Storytelling AI – Turning Physical Environments Into Interactive Narratives",
-            "url": "https://aithority.com/ait-featured-posts/spatial-storytelling-ai-turning-physical-environments-into-interactive-narratives/",
-            "urlToImage": "https://aithority.com/wp-content/uploads/2026/12/Spatial-Storytelling-AI-Turning-physical-environments-into-interactive-narratives2.jpg",
-            "publishedAt": "2026-12-02 07:21:30"
-        },
-        {
-            "source": {
-                "name": "cfotech_in"
-            },
-            "title": "Google & ICT Academy launch free AP student scheme",
-            "url": "https://cfotech.in/story/google-ict-academy-launch-free-ap-student-scheme",
-            "urlToImage": "https://cfotech.in/uploads/story/2026/12/02/compatible_image-story-327344.jpg",
-            "publishedAt": "2026-12-02 06:52:42"
-        },
-        {
-            "source": {
-                "name": "itbrief_in"
-            },
-            "title": "Google & ICT Academy launch free AP student scheme",
-            "url": "https://itbrief.in/story/google-ict-academy-launch-free-ap-student-scheme",
-            "urlToImage": "https://itbrief.in/uploads/story/2026/12/02/compatible_image-story-327344.jpg",
-            "publishedAt": "2026-12-02 06:52:42"
-        },
-        {
-            "source": {
-                "id": "aa569bbaa7b7ef97f7cf8df3cf902947",
-                "name": "Investor's Business Daily",
-                "url": "https://www.investors.com",
-                "country": "us"
-            },
-            "title": "Two Biotechs And This Cybersecurity Name Flash Strength",
-            "url": "https://www.investors.com/research/biotech-eton-stock-sentinelone-cybersecurity-markets-investing/",
-            "urlToImage": "https://www.investors.com/wp-content/uploads/2021/06/Stock-SentinelOne-01-shutt.jpg",
-            "publishedAt": "2026-12-01T13:00:28Z"
-        },
-        {
-            "source": {
-                "id": "01558c024928d45cf320f6f75eede787",
-                "name": "The Guardian",
-                "url": "https://www.theguardian.com",
-                "country": "gb"
-            },
-            "title": "‘Why are people’s bowels in an uproar?’ David Fincher defends using AI in The Further Mis-Adventures of Cliff Booth",
-            "url": "https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth",
-            "urlToImage": "https://i.guim.co.uk/img/media/04e55cbcf4216d20995545a1574b0944af293c9c/421_239_1153_922/master/1153.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2f50b81545fa967e21d71dad5d0885ba",
-            "publishedAt": "2026-12-01T13:00:00Z"
-        },
-        {
-            "source": {
-                "id": "cc589abcee543815a82a8b2856ebe9ed",
-                "name": "Malay Mail",
-                "url": "https://www.malaymail.com",
-                "country": "my"
-            },
-            "title": "‘Slopaganda’ named Oxford’s 2026 word of the year",
-            "url": "https://www.malaymail.com/news/life/2026/12/01/slopaganda-named-oxfords-2026-word-of-the-year/245551",
-            "urlToImage": "https://www.malaymail.com/malaymail/uploads/images/2026/12/01/377375.webp",
-            "publishedAt": "2026-12-01T13:00:00Z"
-        },
-        {
-            "source": {
-                "id": "6a3aad3dbb44ac873f72b594aaea22c4",
-                "name": "The Indian Express",
-                "url": "https://indianexpress.com",
-                "country": "in"
-            },
-            "title": "IIT Roorkee Placements 2027: Day 1 records 363 offers; NVIDIA, Microsoft among recruiters",
-            "url": "https://indianexpress.com/article/education/iit-roorkee-placements-2027-international-offers-top-recruiters-nvidia-microsoft-10986914/",
-            "urlToImage": "https://images.indianexpress.com/2025/12/IIT-Roorkee-Image-via-X.png",
-            "publishedAt": "2026-12-01T12:59:08Z"
-        },
-        {
-            "source": {
-                "id": "eba2f6a49db29efc8343807ba675665f",
-                "name": "NewsBytes",
-                "url": "https://www.newsbytesapp.com",
-                "country": "in"
-            },
-            "title": "Indian security, finance leaders boost cyber budgets, prioritize AI cautiously",
-            "url": "https://www.newsbytesapp.com/news/business/indian-security-finance-leaders-boost-cyber-budgets-prioritize-ai-cautiously/tldr",
-            "urlToImage": "https://i.cdn.newsbytesapp.com/images/l144_10361796128854.jpg",
-            "publishedAt": "2026-12-01T12:44:12Z"
-        },
-        {
-            "source": {
-                "id": "9a9a0fb79c70bbf499d39baca94921ae",
-                "name": "Times of India",
-                "url": "https://timesofindia.indiatimes.com",
-                "country": "in"
-            },
-            "title": "AI on your face, privacy on the line",
-            "url": "https://timesofindia.indiatimes.com/india/ai-on-your-face-privacy-on-the-line/articleshow/136331084.cms",
-            "urlToImage": "https://static.toiimg.com/thumb/msid-136331387,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-            "publishedAt": "2026-12-01T12:39:00Z"
-        },
-        {
-            "source": {
-                "id": "8da923084554b2821233d6c5c5f02c97",
-                "name": "Fox News",
-                "url": "https://www.foxnews.com",
-                "country": "us"
-            },
-            "title": "Nearly 2 billion login credentials exposed online",
-            "url": "https://www.foxnews.com/tech/nearly-2-billion-login-credentials-exposed-online",
-            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/women-office-laptop-work.jpg",
-            "publishedAt": "2026-12-01T12:28:08Z"
-        },
-        {
-            "source": {
-                "id": "44d394a4e765f82b49b452e4302a72b0",
-                "name": "Business Standard",
-                "url": "https://www.business-standard.com",
-                "country": "in"
-            },
-            "title": "Indian enterprises expect cybersecurity budgets to rise in FY27: PwC report",
-            "url": "https://www.business-standard.com/budget/news/indian-enterprises-expect-cybersecurity-budgets-to-rise-in-fy27-pwc-report-126120100927_1.html",
-            "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-07/10/thumb/fitandfill/1200X628/1783674220-202.jpg",
-            "publishedAt": "2026-12-01T12:26:24Z"
-        },
-        {
-            "source": {
-                "id": "dd1d806725f45e4403e75c1bb23b447a",
-                "name": "The Irish Times",
-                "url": "https://www.irishtimes.com",
-                "country": "ie"
-            },
-            "title": "Canada latest target in wave of AI-enabled cyberattacks",
-            "url": "https://www.irishtimes.com/world/canada/2026/12/01/canada-latest-target-in-wave-of-ai-enabled-cyberattacks/",
-            "urlToImage": "https://www.irishtimes.com/resizer/v2/JQKTRBDQCNALPPLJJ2LA7PZMDA.jpg?smart=true&auth=58e438f6239e75f63fd53083f15c09dca556a9dc8c2428c0f9e20059a9a1ce75&width=1200&height=630",
-            "publishedAt": "2026-12-01T12:24:00Z"
-        },
-        {
-            "source": {
-                "id": "c45dc51281d68ce51bff0cc4fe959bbf",
-                "name": "TechBullion",
-                "url": "https://techbullion.com",
-                "country": "gb"
-            },
-            "title": "How Aleksandr Yampolskiy Is Advancing Third-Party Risk Management",
-            "url": "https://techbullion.com/how-aleksandr-yampolskiy-is-advancing-third-party-risk-management/",
-            "urlToImage": "https://techbullion.com/wp-content/uploads/2026/12/vv-1.png",
-            "publishedAt": "2026-12-01T12:23:54Z"
-        },
-        {
-            "source": {
-                "id": "34cc62608b4607dc3a776802caadb7bd",
-                "name": "ThePrint",
-                "url": "https://theprint.in",
-                "country": "in"
-            },
-            "title": "Google to set up AI hardware integration facility, logistics hub in Visakhapatnam",
-            "url": "https://theprint.in/economy/google-to-set-up-ai-hardware-integration-facility-logistics-hub-in-visakhapatnam/3114399/",
-            "urlToImage": "https://staticprintenglish.theprint.in/wp-content/uploads/2023/06/theprint_default_image_new.jpg",
-            "publishedAt": "2026-12-01T12:21:43Z"
-        },
-        {
-            "source": {
-                "id": "44d394a4e765f82b49b452e4302a72b0",
-                "name": "Business Standard",
-                "url": "https://www.business-standard.com",
-                "country": "in"
-            },
-            "title": "Indian businesses' tech spending set to rise 6-8% in 2026: Bain & Company",
-            "url": "https://www.business-standard.com/industry/news/indian-businesses-tech-spending-set-to-rise-6-8-in-2026-bain-company-126120100912_1.html",
-            "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-01/04/thumb/fitandfill/1200X628/1767549010-7773.jpg",
-            "publishedAt": "2026-12-01T12:19:09Z"
-        },
-        {
-            "source": {
-                "id": "1b97b25c0ec482f85326378f82f7f815",
-                "name": "Fox Business",
-                "url": "https://www.foxbusiness.com",
-                "country": "us"
-            },
-            "title": "Anthropic AI tests future encryption limits as experts urge companies not to delay cybersecurity upgrades",
-            "url": "https://www.foxbusiness.com/fox-news-tech/anthropic-ai-tests-future-encryption-limits-experts-urge-companies-delay-cybersecurity-upgrades",
-            "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/anthropic-ceo-dario-amodei.jpg?ve=1&tl=1",
-            "publishedAt": "2026-12-01T12:17:34Z"
-        },
-        {
-            "source": {
-                "id": "b270331faaf20dc58f78e3a4fb5c2faf",
-                "name": "NewsBreak",
-                "url": "https://www.newsbreak.com",
-                "country": "us"
-            },
-            "title": "Anthropic AI tests future encryption limits as experts urge companies not to delay cybersecurity upgrades",
-            "url": "https://www.newsbreak.com/fox-business-1600402/5040494095758-anthropic-ai-tests-future-encryption-limits-as-experts-urge-companies-not-to-delay-cybersecurity-upgrades",
-            "urlToImage": "https://img.particlenews.com/img/id/1mEta0_1HcvDeZp00",
-            "publishedAt": "2026-12-01T12:17:00Z"
-        },
-        {
-            "source": {
-                "id": "77b86639d1384ac68141803ec5db27c0",
-                "name": "NBC News",
-                "url": "https://www.nbcnews.com",
-                "country": "us"
-            },
-            "title": "‘Slopaganda’ is Oxford’s word of the year, reflecting concern about flood of AI-generated content",
-            "url": "https://www.nbcnews.com/news/us-news/slopaganda-oxfords-word-year-reflecting-concern-flood-ai-generated-con-rcna612152",
-            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/newscms/2016_46/1799631/161116-oxford-dictionaries-830p.jpg",
-            "publishedAt": "2026-12-01T12:03:21Z"
-        },
-        {
-            "source": {
-                "id": "263578fdccd92a76494cd34055806fcc",
-                "name": "Phys.org",
-                "url": "https://phys.org",
-                "country": "gb"
-            },
-            "title": "Study proposes integrating artificial intelligence and natural processes to restore forests",
-            "url": "https://phys.org/news/2026-12-artificial-intelligence-natural-forests.html",
-            "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/tree-planting.jpg",
-            "publishedAt": "2026-12-01T12:00:06Z"
-        },
-        {
-            "source": {
-                "id": "85b540771682043e2a9f294068f5345b",
-                "name": "Breitbart News Network",
-                "url": "https://www.breitbart.com",
-                "country": "us"
-            },
-            "title": "'Slopaganda' Named Oxford Word of the Year for 2026",
-            "url": "https://www.breitbart.com/politics/2026/12/01/slopaganda-named-oxford-word-of-the-year-for-2026/",
-            "urlToImage": "https://media.breitbart.com/media/2026/12/slopaganda-640x335.jpg",
-            "publishedAt": "2026-12-01T11:54:41Z"
-        },
-        {
-            "source": {
-                "id": "85b540771682043e2a9f294068f5345b",
-                "name": "Breitbart News Network",
-                "url": "https://www.breitbart.com",
-                "country": "us"
-            },
-            "title": "'Slopaganda' Named Oxford Word of the Year for 2026",
-            "url": "https://www.breitbart.com/tech/2026/12/01/slopaganda-named-oxford-word-of-the-year-for-2026/",
-            "urlToImage": "https://media.breitbart.com/media/2026/12/slopaganda-640x335.jpg",
-            "publishedAt": "2026-12-01T11:54:41Z"
-        },
-        {
-            "source": {
-                "id": "72ea416416ab0eec8fe687d6262961e8",
-                "name": "Finbold",
-                "url": "https://finbold.com",
-                "country": "bg"
-            },
-            "title": "Machine learning algorithm sets Shiba Inu (SHIB) price on December 31, 2026",
-            "url": "https://finbold.com/machine-learning-algorithm-sets-shiba-inu-shib-price-on-december-31-2026/",
-            "urlToImage": "https://finbold.com/cdn-cgi/image/format=auto,quality=90,width=1600,height=900,fit=cover/https://assets.finbold.com/uploads/2026/12/machine-learning-algorithm-sets-shiba-inu-shib-price-on-december-31-2026-58361c.webp",
-            "publishedAt": "2026-12-01T11:53:39Z"
-        },
-        {
-            "source": {
-                "id": "ca84296ef941bfa461f4239a2290cb99",
-                "name": "News18",
-                "url": "https://www.news18.com",
-                "country": "in"
-            },
-            "title": "Your Next Computer May Read Your Mind: Amazon CTO's 5 Predictions For The Future",
-            "url": "https://www.news18.com/tech/your-next-computer-may-read-your-mind-amazon-ctos-5-predictions-for-the-future-10448414.html",
-            "urlToImage": "https://images.news18.com/ibnlive/uploads/2026/12/Amazon-CTO-2026-12-508eb62f1f140a59e866924cf105aa70-1200x675.jpg",
-            "publishedAt": "2026-12-01T11:50:01Z"
-        },
-        {
-            "source": {
-                "id": "85e5403407038478a5e7d8d100ff8e8f",
-                "name": "CP24 Toronto",
-                "url": "https://www.cp24.com",
-                "country": "ca"
-            },
-            "title": "Oxford's word of the year: 'Slopaganda'",
-            "url": "https://www.cp24.com/news/world/2026/12/01/slopaganda-is-oxfords-word-of-the-year-reflecting-concern-about-flood-of-ai-generated-content/",
-            "urlToImage": "https://www.cp24.com/resizer/v2/ZWHZVE54OQJW2QWTFJHNQWO5DU.jpg?smart=true&auth=8047cfa24f1cb76272ea7293d13d5d525bffa64b6ae1c7a40582d4e956ed2ead&width=1200&height=630",
-            "publishedAt": "2026-12-01T11:47:10Z"
-        },
-        {
-            "source": {
-                "id": "f60b85dc559d286e4100ce1120d5caec",
-                "name": "PLOS (Public Library of Science)",
-                "url": "https://journals.plos.org",
-                "country": "us"
-            },
-            "title": "An explainable machine learning model for predicting in-hospital mortality in critically ill patients with urinary tract infection: A multicenter cohort study",
-            "url": "https://journals.plos.org/digitalhealth/article?id=10.1371%2Fjournal.pdig.0001847",
-            "urlToImage": "https://journals.plos.org/digitalhealth/article/figure/image?id=10.1371/journal.pdig.0001847.g007&size=inline",
-            "publishedAt": "2026-12-01T00:00:00Z"
-        },
-        {
-            "source": {
-                "id": "f60b85dc559d286e4100ce1120d5caec",
-                "name": "PLOS (Public Library of Science)",
-                "url": "https://journals.plos.org",
-                "country": "us"
-            },
-            "title": "Identification of key environmental drivers for spatial risk of severe fever with thrombocytopenia syndrome: A case study of Anhui Province",
-            "url": "https://journals.plos.org/plosntds/article?id=10.1371%2Fjournal.pntd.0014903",
-            "urlToImage": "https://journals.plos.org/plosntds/article/figure/image?id=10.1371/journal.pntd.0014903.g005&size=inline",
-            "publishedAt": "2026-12-01T00:00:00Z"
-        },
-        {
-            "source": {
-                "name": "analyticsinsight"
-            },
-            "title": "7 High-Paying AI Job Roles to Target in 2027",
-            "url": "https://www.analyticsinsight.net/photo/7-high-paying-ai-job-roles-to-target-in-2027",
-            "urlToImage": "https://media.assettype.com/analyticsinsight/2026-12-01/pp5d61tz/7-High-Paying-AI-Job-Roles-to-Target-in-2027.jpg",
-            "publishedAt": "2026-12-01 13:00:00"
-        },
-        {
-            "source": {
-                "name": "techpowerup"
-            },
-            "title": "(PR) XPG Launches ARMAX AWAKEN RGB DDR5 Memory",
-            "url": "https://www.techpowerup.com/355362/xpg-launches-armax-awaken-rgb-ddr5-memory",
-            "urlToImage": "https://www.techpowerup.com/img/duFoSWcn5h43OOr1.jpg",
-            "publishedAt": "2026-12-01 12:28:58"
-        },
-        {
-            "source": {
-                "name": "techradar"
-            },
-            "title": "Microsoft's AI chief raises alarm over advanced AI models",
-            "url": "https://www.techradar.com/ai-platforms-assistants/microsofts-ai-boss-warns-were-crossing-a-threshold-after-an-unreleased-ai-produced-a-proof-for-a-150-year-old-math-problem",
-            "urlToImage": "https://cdn.mos.cms.futurecdn.net/ZBLBsyE8dKtW5P7VcoMsKJ-1920-80.jpg",
-            "publishedAt": "2026-12-01 11:44:22"
-        },
-        {
-            "source": {
-                "name": "inc42"
-            },
-            "title": "30 Startups To Watch: Startups That Caught Our Eye In November 2026",
-            "url": "https://inc42.com/startups/30-startups-to-watch-startups-that-caught-our-eye-in-november-2026/",
-            "urlToImage": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-100-37.jpg",
-            "publishedAt": "2026-12-01 11:19:55"
-        },
-        {
-            "source": {
-                "name": "infotechlead"
-            },
-            "title": "Major IT Services Contracts in November 2026: Wipro, Kyndryl, Cognizant and IBM Win Big as Competition Intensifies",
-            "url": "https://infotechlead.com/software/major-it-services-contracts-in-november-2026-wipro-kyndryl-cognizant-and-ibm-win-big-as-competition-intensifies-99977",
-            "urlToImage": "https://infotechlead.com/wp-content/uploads/2026/12/Major-IT-services-contracts-announced-in-November-2026.jpg",
-            "publishedAt": "2026-12-01 10:36:57"
-        },
-        {
-            "source": {
-                "name": "arizonaherald"
-            },
-            "title": "Google eyes more SpaceX computing capacity, Musk says",
-            "url": "http://www.arizonaherald.com/news/279471511/google-eyes-more-spacex-computing-capacity-musk-says",
-            "urlToImage": "https://chitra-api.kreatio.com/api/v1/wps/de5cad2/6e543ec1-637a-47b1-8eb5-ae05411bdb41/1/3-Google-Texas-600x315.jpeg",
-            "publishedAt": "2026-12-01 10:22:00"
-        },
-        {
-            "source": {
-                "name": "techcrunch"
-            },
-            "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-            "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-            "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/11/soket-ai-co-founders.jpg",
-            "publishedAt": "2026-12-01 08:30:00"
-        },
-        {
-            "source": {
-                "name": "indianstartuptimes"
-            },
-            "title": "Tech Delivery 100 – India’s Top 100 Technology Delivery Leaders",
-            "url": "https://www.indianstartuptimes.com/news/tech-delivery-100-indias-top-100-technology-delivery-leaders/",
-            "urlToImage": "https://i0.wp.com/www.indianstartuptimes.com/wp-content/uploads/2026/12/IST-Award-Design.jpg",
-            "publishedAt": "2026-12-01 08:02:33"
-        },
-        {
-            "source": {
-                "id": "0a4c92a1a91d0994627a96e134064d69",
-                "name": "Medical Xpress",
-                "url": "https://medicalxpress.com",
-                "country": "gb"
-            },
-            "title": "3D mapping of X-SCID gene therapy reveals genomic features that predict safety",
-            "url": "https://medicalxpress.com/news/2026-11-3d-scid-gene-therapy-reveals.html",
-            "urlToImage": "https://scx2.b-cdn.net/gfx/news/2026/3d-mapping-of-x-scid-g.jpg",
-            "publishedAt": "2026-11-30T17:40:06Z"
-        },
-        {
-            "source": {
-                "id": "9a9a0fb79c70bbf499d39baca94921ae",
-                "name": "Times of India",
-                "url": "https://timesofindia.indiatimes.com",
-                "country": "in"
-            },
-            "title": "IIT placements 2026: Fewer software companies land up, but more openings in AI and high-frequency trading",
-            "url": "https://timesofindia.indiatimes.com/city/mumbai/iit-placements-2026-fewer-software-companies-land-up-but-more-openings-in-ai-and-high-frequency-trading/articleshow/136303570.cms",
-            "urlToImage": "https://static.toiimg.com/thumb/msid-134572956,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-            "publishedAt": "2026-11-30T17:21:00Z"
-        },
-        {
-            "source": {
-                "id": "0a4c92a1a91d0994627a96e134064d69",
-                "name": "Medical Xpress",
-                "url": "https://medicalxpress.com",
-                "country": "gb"
-            },
-            "title": "AI helps spot unsuspected cancers in the lungs on routine chest X-rays",
-            "url": "https://medicalxpress.com/news/2026-11-ai-unsuspected-cancers-lungs-routine.html",
-            "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/chest-x-ray.jpg",
-            "publishedAt": "2026-11-30T17:20:01Z"
-        },
-        {
-            "source": {
-                "id": "cadb39a62eb53fe1fd1524fc363c0a5f",
-                "name": "BayToday",
-                "url": "https://www.baytoday.ca",
-                "country": "ca"
-            },
-            "title": "Energy minister makes case for Canada-U.S. co-operation in Washington",
-            "url": "https://www.baytoday.ca/national-news/energy-minister-makes-case-for-canada-us-co-operation-in-washington-13074215",
-            "urlToImage": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/11/983037222d3cc6e7ac002dbced18a60fb514a0510cc71a02f9d9bc406d7c2b23.jpg;w=1200;h=800;mode=crop",
-            "publishedAt": "2026-11-30T17:18:57Z"
         }
     ]
 }
