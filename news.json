@@ -1,6 +1,126 @@
 {
-    "lastUpdatedAt": "2026-12-13T22:30:32.178335Z",
+    "lastUpdatedAt": "2026-12-14T10:24:15.646554Z",
     "articles": [
+        {
+            "source": {
+                "id": "9be5b4bbb9f248b07ea426a1fb9ba55c",
+                "name": "Australian Financial Review",
+                "url": "https://www.afr.com",
+                "country": "au"
+            },
+            "title": "As AI accelerates, closing the vulnerability gap becomes essential",
+            "url": "https://www.afr.com/technology/as-ai-accelerates-closing-the-vulnerability-gap-becomes-essential-20261214-p61kzl",
+            "urlToImage": "https://static.ffx.io/images/$zoom_0.7874%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_11/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/66efa02d25583a777af5d73176f5c1702a0c92806e920ffd8ea441f191f42431",
+            "publishedAt": "2026-12-13T22:23:51Z"
+        },
+        {
+            "source": {
+                "id": "0d429ea54fdbe8e34c582aa31bc81aba",
+                "name": "The Boston Globe",
+                "url": "https://www.bostonglobe.com",
+                "country": "us"
+            },
+            "title": "Trump is expected to push Xi on detained US scholars, as US arrests Chinese scientists",
+            "url": "https://www.bostonglobe.com/2026/12/13/world/trump-is-expected-push-xi-detained-us-scholars-us-arrests-chinese-scientists/",
+            "urlToImage": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/UJLNDHTN24E366WMHDYERYPW4Y.jpg?auth=1dd4243f0712938430f3ab9fc37ccc6ae6fae946caae5b649846d470d5eacc8a&width=1440",
+            "publishedAt": "2026-12-13T21:06:33Z"
+        },
+        {
+            "source": {
+                "id": "027234d3c0a6aefa3d7ab81380e63d86",
+                "name": "LBC",
+                "url": "https://www.lbc.co.uk",
+                "country": "gb"
+            },
+            "title": "Burnham arrives in Miami to push for global AI agreement as UK prepares to take over G20",
+            "url": "https://www.lbc.co.uk/article/burnham-arrives-in-miami-to-push-for-global-ai-agreement-5HjdpMq_2/",
+            "urlToImage": "https://images.globalplayer.com/images/862173?crop=16_9&width=1200&signature=nirgW-rIr6vPBn6JQO0rSplcrtI=",
+            "publishedAt": "2026-12-13T20:24:38Z"
+        },
+        {
+            "source": {
+                "id": "6330fe7e7b8cfc9b8540c05881fcc289",
+                "name": "U.Today",
+                "url": "https://u.today",
+                "country": "ae"
+            },
+            "title": "Fed President Kashkari: ‘There’s No Use Case for Crypto’",
+            "url": "https://u.today/fed-president-kashkari-theres-no-use-case-for-crypto",
+            "urlToImage": "https://u.today/sites/default/files/styles/twitterwithoutlogo/public/2026-12/4342342342343222%20%281%29.png",
+            "publishedAt": "2026-12-13T20:05:13Z"
+        },
+        {
+            "source": {
+                "id": "e625db5625a6afdc9503f3777a0f9c15",
+                "name": "Sioux City Journal",
+                "url": "https://siouxcityjournal.com",
+                "country": "us"
+            },
+            "title": "South Dakota Board advances policy requiring inclusion of AI in state university degree programs",
+            "url": "https://siouxcityjournal.com/news/state-regional/education/article_60ef31e5-448a-4a23-a29c-6764067ced6b.html",
+            "urlToImage": "https://bloximages.chicago2.vip.townnews.com/siouxcityjournal.com/content/tncms/assets/v3/editorial/6/0e/60ef31e5-448a-4a23-a29c-6764067ced6b/6b1e1c9ed6f4c.social.jpg?resize=1500%2C903",
+            "publishedAt": "2026-12-13T20:00:00Z"
+        },
+        {
+            "source": {
+                "id": "7b4f42ae3a5b2e91e272ab26ccca6128",
+                "name": "ABC (Australian Broadcasting Corporation)",
+                "url": "https://www.abc.net.au",
+                "country": "au"
+            },
+            "title": "Federal politics live: PM meets with OpenAI chief during trip to the US",
+            "url": "https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226",
+            "urlToImage": "https://live-production.wcms.abc-cdn.net.au/cc50002a535b66fc350deef5be8b4dd9?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
+            "publishedAt": "2026-12-13T19:55:25Z"
+        },
+        {
+            "source": {
+                "id": "4ee8a93f92a1be4ced3de6f96b13bcca",
+                "name": "Africanews",
+                "url": "https://www.africanews.com",
+                "country": "fr"
+            },
+            "title": "Africa's $1 trillion AI promise meets a basic test: power, data and rules",
+            "url": "https://www.africanews.com/2026/11/30/africas-1-trillion-ai-promise-meets-a-basic-test-power-data-and-rules/",
+            "urlToImage": "https://images.euronews.com/articles/stories/10/03/28/69/1024x538_cmsv2_7acea61d-01d2-580d-8fa7-13ef9e9c4aee-10032869.jpg",
+            "publishedAt": "2026-12-13T19:54:01Z"
+        },
+        {
+            "source": {
+                "id": "9a9a0fb79c70bbf499d39baca94921ae",
+                "name": "Times of India",
+                "url": "https://timesofindia.indiatimes.com",
+                "country": "in"
+            },
+            "title": "Ninja takes aim at Epic Games’ AI strategy after 1,000 layoffs, reveals why he is avoiding AI content",
+            "url": "https://timesofindia.indiatimes.com/world/us-streamers/ninja-takes-aim-at-epic-games-ai-strategy-after-1000-layoffs-reveals-why-he-is-avoiding-ai-content/articleshow/136709463.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/msid-136709482,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "publishedAt": "2026-12-13T19:45:00Z"
+        },
+        {
+            "source": {
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
+                "country": "in"
+            },
+            "title": "Era of globalism is over: VP Vance warns CEOs of worker discontent",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/era-of-globalism-is-over-vp-vance-warns-ceos-of-worker-discontent/articleshow/136709444.cms",
+            "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-87520,resizemode-75,msid-136709444/news/international/world-news/era-of-globalism-is-over-vp-vance-warns-ceos-of-worker-discontent.jpg",
+            "publishedAt": "2026-12-13T19:37:48Z"
+        },
+        {
+            "source": {
+                "id": "458ddf355ab77631d3eb3dd84a0351b4",
+                "name": "Business Insider",
+                "url": "https://www.businessinsider.com",
+                "country": "us"
+            },
+            "title": "Terence Tao Says Humanity Is Not Center of the Intellectual Universe",
+            "url": "https://www.businessinsider.com/terence-tao-ai-changes-philosophy-humans-2026-12",
+            "urlToImage": "https://i.insider.com/6b1ed338efeedefff8b7c03e?width=1200&format=jpeg",
+            "publishedAt": "2026-12-13T19:34:45Z"
+        },
         {
             "source": {
                 "id": "9a9a0fb79c70bbf499d39baca94921ae",
@@ -120,6 +240,51 @@
             "url": "https://www.manilatimes.net/2026/12/13/tmt-newswire/medical-solutions-bets-on-filipino-talent-to-drive-its-virtual-healthcare-expansion/2489089",
             "urlToImage": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/13/1347357.jpg",
             "publishedAt": "2026-12-13T07:41:00Z"
+        },
+        {
+            "source": {
+                "name": "firstpost"
+            },
+            "title": "‘Regulation will be AI innovation’s best friend’: Experts discuss the future of artificial intelligence at Firstpost G20 Dialogues",
+            "url": "https://www.firstpost.com/tech/regulation-will-be-ai-innovations-best-friend-experts-discuss-the-future-of-artificial-intelligence-at-firstpost-g20-dialogues-14066421.html",
+            "urlToImage": "https://images.firstpost.com/uploads/2026/12/Hem-Saroya-Who-owns-AI-2026-12-474a1b0cd4da4994ff91eb8ff7b9994a.jpg",
+            "publishedAt": "2026-12-13 18:42:48"
+        },
+        {
+            "source": {
+                "name": "blogs_sap"
+            },
+            "title": "Everything about SAP Business AI FinOps",
+            "url": "https://community.sap.com/t5/technology-blog-posts-by-members/everything-about-sap-business-ai-finops/ba-p/14540526",
+            "urlToImage": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "publishedAt": "2026-12-13 15:45:38"
+        },
+        {
+            "source": {
+                "name": "thesequence"
+            },
+            "title": "The Sequence Radar: The Robots Are Working Late. The Bulldozers Are Parked.",
+            "url": "https://thesequence.substack.com/p/the-sequence-radar-the-robots-are",
+            "urlToImage": "https://substackcdn.com/image/fetch/$s_!Hdpc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F06f8bae1-62d3-4f1c-b71d-f124e0c29d36_1456x816.png",
+            "publishedAt": "2026-12-13 12:02:22"
+        },
+        {
+            "source": {
+                "name": "in_mashable"
+            },
+            "title": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report",
+            "url": "https://in.mashable.com/tech/117243/saas-hiring-declines-7-percent-in-2026-but-ai-skills-feature-in-25-percent-of-job-listings-report",
+            "urlToImage": "https://sm.mashable.com/mashable_in/photo/default/artificial-intellegence-mash_z417.jpg",
+            "publishedAt": "2026-12-13 11:30:16"
+        },
+        {
+            "source": {
+                "name": "menafn"
+            },
+            "title": "From Breakthrough Innovation To Commercial Impact: Expand North Star 2026 Explores AI's Next Frontier Amid Record Investment Levels",
+            "url": "https://menafn.com/1112108233/From-Breakthrough-Innovation-To-Commercial-Impact-Expand-North-Star-2026-Explores-AIs-Next-Frontier-Amid-Record-Investment-Levels",
+            "urlToImage": "https://menafn.com/images/Menafn_SmallLogo.jpg",
+            "publishedAt": "2026-12-13 10:30:23"
         },
         {
             "source": {
@@ -3138,162 +3303,6 @@
             "url": "https://techbullion.com/the-hidden-challenge-of-artificial-intelligence-in-radiology-why-quality-assurance-must-keep-pace-with-innovation/",
             "urlToImage": "https://techbullion.com/wp-content/uploads/2026/12/ebc68062-17dd-44e8-9df3-5a2a463beb96.jpg",
             "publishedAt": "2026-12-05T08:47:03Z"
-        },
-        {
-            "source": {
-                "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
-                "name": "Devdiscourse",
-                "url": "https://www.devdiscourse.com",
-                "country": "in"
-            },
-            "title": "\"We want to get him back into action\": Trump defends NVIDIA CEO Jensen Huang after congressional grilling",
-            "url": "https://www.devdiscourse.com/article/international/4017042-we-want-to-get-him-back-into-action-trump-defends-nvidia-ceo-jensen-huang-after-congressional-grilling",
-            "urlToImage": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/05_12_2026_13_54_56_9722933.jpg&width=920&format=jpeg",
-            "publishedAt": "2026-12-05T08:25:00Z"
-        },
-        {
-            "source": {
-                "id": "f282f77e41f55d72f00fefcaccc92954",
-                "name": "ANI (Asian News International)",
-                "url": "https://www.aninews.in",
-                "country": "in"
-            },
-            "title": "\"We want to get him back into action\": Trump defends NVIDIA CEO Jensen Huang after congressional grilling",
-            "url": "https://www.aninews.in/news/world/us/we-want-to-get-him-back-into-action-trump-defends-nvidia-ceo-jensen-huang-after-congressional-grilling20261205135001/",
-            "urlToImage": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261205081316-thumbnail-320x180-70.jpg",
-            "publishedAt": "2026-12-05T08:20:01Z"
-        },
-        {
-            "source": {
-                "id": "0c047612bc7bc0113342d2651f47b208",
-                "name": "GB News",
-                "url": "https://www.gbnews.com",
-                "country": "gb"
-            },
-            "title": "King Charles unveils 'Machina Carta' to protect humanity against AI",
-            "url": "https://www.gbnews.com/royal/king-charles-machina-carta-protect-humanity-ai",
-            "urlToImage": "https://www.gbnews.com/media-library/king-charles.jpg?id=68841312&width=1200&height=600&coordinates=0%2C173%2C0%2C660",
-            "publishedAt": "2026-12-05T06:48:43Z"
-        },
-        {
-            "source": {
-                "id": "f2ddccedc9e60d844e7a1045928cad48",
-                "name": "Lokmat Times",
-                "url": "https://www.lokmattimes.com",
-                "country": "in"
-            },
-            "title": "YouTube Updates AI Music Monetisation Rules to Protect Human Artists",
-            "url": "https://www.lokmattimes.com/technology/youtube-updates-ai-music-monetisation-rules-to-protect-human-artists-a001-w01/",
-            "urlToImage": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261205064644_202612.jpg",
-            "publishedAt": "2026-12-05T06:46:59Z"
-        },
-        {
-            "source": {
-                "id": "a7ae5ecb2b2c41a3addf1d2e51ceb032",
-                "name": "Firstpost",
-                "url": "https://www.firstpost.com",
-                "country": "in"
-            },
-            "title": "75 nations urge nuclear powers to keep AI out of nuclear command, keep weapons under human control",
-            "url": "https://www.firstpost.com/world/75-nations-urge-nuclear-powers-to-keep-ai-out-of-nuclear-command-keep-weapons-under-human-control-14064670.html",
-            "urlToImage": "https://images.firstpost.com/uploads/2026/12/Untitled-Design-2026-12-cf2418331fff6eb3b2fb288a84f151cd-1200x675.jpg?im=FitAndFill,width=1200,height=675",
-            "publishedAt": "2026-12-05T00:35:58Z"
-        },
-        {
-            "source": {
-                "id": "49a7f1ba9210f605feb836064eb8351e",
-                "name": "Euro Weekly News",
-                "url": "https://euroweeklynews.com",
-                "country": "es"
-            },
-            "title": "Bill Gates warns major cyberattacks could make headlines every week for years",
-            "url": "https://euroweeklynews.com/2026/12/05/bill-gates-warns-major-cyberattacks-could-make-headlines-every-week-for-years/",
-            "urlToImage": "https://euroweeklynews.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-01.02.40.png",
-            "publishedAt": "2026-12-05T00:12:02Z"
-        },
-        {
-            "source": {
-                "id": "2ff4b6327735b249ca9fe9bb8f044251",
-                "name": "The Hitavada",
-                "url": "https://www.thehitavada.com",
-                "country": "in"
-            },
-            "title": "Tread Cautiously",
-            "url": "https://www.thehitavada.com/Encyc/2026/12/5/tread-cautiously.html",
-            "urlToImage": "https://www.thehitavada.com/Encyc/2026/12/4/Editorial_202612041116078621.jpg",
-            "publishedAt": "2026-12-05T00:00:00Z"
-        },
-        {
-            "source": {
-                "name": "devto"
-            },
-            "title": "3-Decimal MENA E-Invoicing (Jordan JoFotara, Bahrain, Oman), dbt/DuckDB, Arabic RAG & W3C did:web Provenance",
-            "url": "https://dev.to/nbrain/3-decimal-mena-e-invoicing-jordan-jofotara-bahrain-oman-dbtduckdb-arabic-rag-w3c-didweb-22gh",
-            "urlToImage": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe2h8pbkwnt4tw6x30qka.png",
-            "publishedAt": "2026-12-05 23:58:22"
-        },
-        {
-            "source": {
-                "name": "economictimes_indiatimes"
-            },
-            "title": "India's employers expect 28% of roles to change by 2032 as AI drives job shifts: WEF report",
-            "url": "https://economictimes.indiatimes.com/jobs/hr-policies-trends/indias-employers-expect-28-of-roles-to-change-by-2032-as-ai-drives-job-shifts-wef-report/articleshow/136493547.cms",
-            "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-105202,resizemode-75,msid-136493547/jobs/hr-policies-trends/indias-employers-expect-28-of-roles-to-change-by-2032-as-ai-drives-job-shifts-wef-report.jpg",
-            "publishedAt": "2026-12-05 23:36:51"
-        },
-        {
-            "source": {
-                "name": "wccftech"
-            },
-            "title": "V-Color 128GB DDR5 OC RDIMM Modules Hit 8000 MT/s On GIGABYTE’s WRX90 AI TOP Board For Threadripper PRO Workstations",
-            "url": "https://wccftech.com/v-color-launches-128gb-ddr5-oc-rdimm-modules-with-up-to-8000-mt-s/",
-            "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/V-Color-DDR5-128-GB-1456x819.jpg",
-            "publishedAt": "2026-12-05 12:38:50"
-        },
-        {
-            "source": {
-                "name": "milwaukeeindependent"
-            },
-            "title": "How AI is reshaping the entertainment industry in China from stand-up comedy to virtual singers",
-            "url": "https://www.milwaukeeindependent.com/newswire/ai-reshaping-entertainment-industry-china-stand-comedy-virtual-singers/",
-            "urlToImage": "http://www.milwaukeeindependent.com/wp-content/uploads/2026/12/120526_AIChinaEntertainment_01_NgHanGuan.jpg",
-            "publishedAt": "2026-12-05 11:00:21"
-        },
-        {
-            "source": {
-                "name": "newsweek"
-            },
-            "title": "Kazakhstan’s Deputy PM: AI Growth Means New Markets for US Tech | Opinion",
-            "url": "https://www.newsweek.com/kazakhstans-deputy-pm-ai-growth-means-new-markets-for-us-tech-opinion-12789430",
-            "urlToImage": "https://assets.newsweek.com/wp-content/uploads/2026/12/DPM-Jensen-Huang-2.jpeg?w=1600&h=900&q=88",
-            "publishedAt": "2026-12-05 10:30:00"
-        },
-        {
-            "source": {
-                "name": "dharmakshethra"
-            },
-            "title": "BEL Partners With G1 Offshore & Marine to Develop Advanced Defence Technology Solutions",
-            "url": "https://dharmakshethra.com/bel-partners-with-g1-offshore-marine-to-develop-advanced-defence-technology-solutions/",
-            "urlToImage": "https://dharmakshethra.com/wp-content/uploads/2026/12/BEL-.webp",
-            "publishedAt": "2026-12-05 09:30:00"
-        },
-        {
-            "source": {
-                "name": "scconline"
-            },
-            "title": "Call for Papers: MANUU Law School invites research papers for 3rd International Conference on Law and Technology 2027; Abstract submission open until 21 December",
-            "url": "https://www.scconline.com/blog/post/2026/12/05/manuu-3rd-international-conference-law-technology-2027-call-for-papers/",
-            "urlToImage": "https://www.scconline.com/blog/wp-content/uploads/2026/12/3rd-International-Conference-on-Law-and-Technology-2027.webp",
-            "publishedAt": "2026-12-05 06:30:52"
-        },
-        {
-            "source": {
-                "name": "hackernoon"
-            },
-            "title": "256 Blog Posts To Learn About Dlt",
-            "url": "https://hackernoon.com/256-blog-posts-to-learn-about-dlt",
-            "urlToImage": "https://cdn.hackernoon.com/images/github/dlt-49.png",
-            "publishedAt": "2026-12-05 03:01:03"
         }
     ]
 }
