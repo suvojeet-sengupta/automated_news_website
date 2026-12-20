@@ -1,6 +1,54 @@
 {
-    "lastUpdatedAt": "2026-12-20T05:51:05.710716Z",
+    "lastUpdatedAt": "2026-12-20T11:32:08.810758Z",
     "articles": [
+        {
+            "source": {
+                "id": "492abf277b7277432148b61b21ddc836",
+                "name": "Los Angeles Times",
+                "url": "https://www.latimes.com",
+                "country": "us"
+            },
+            "title": "The words that defined 2026 tell a story about our anxieties, and aspirations",
+            "url": "https://www.latimes.com/world-nation/story/2026-12-19/words-that-defined-2026-tell-story-about-our-anxieties-aspirations",
+            "urlToImage": "https://ca-times.brightspotcdn.com/dims4/default/64e287b/2147483647/strip/true/crop/2400x1260+0+0/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fdf%2F45%2F57d858144a2a88575fa2b03080bb%2Flatlogo-ss.jpg",
+            "publishedAt": "2026-12-19T21:50:19Z"
+        },
+        {
+            "source": {
+                "id": "492abf277b7277432148b61b21ddc836",
+                "name": "Los Angeles Times",
+                "url": "https://www.latimes.com",
+                "country": "us"
+            },
+            "title": "Second Google engineer resigns publicly amid AI concerns",
+            "url": "https://www.latimes.com/world-nation/story/2026-12-19/second-google-engineer-resigns-publicly-amid-ai-concerns",
+            "urlToImage": "https://ca-times.brightspotcdn.com/dims4/default/a2969ed/2147483647/strip/true/crop/3487x1831+0+247/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Ff8%2F5e%2F2330db794188a71baaf970b31961%2F507985abb62f4ed7a2bd12b6055a2aff.jpg",
+            "publishedAt": "2026-12-19T21:37:05Z"
+        },
+        {
+            "source": {
+                "id": "c5725557f39c24c8b029ee39900a8406",
+                "name": "The Tribune",
+                "url": "https://www.tribuneindia.com",
+                "country": "in"
+            },
+            "title": "Growing unease over AI safety: Google researcher Nanda quits",
+            "url": "https://www.tribuneindia.com/news/india/growing-unease-over-ai-safety-google-researcher-nanda-quits/",
+            "urlToImage": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWVhMDBiOTYwLWZiZTMtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
+            "publishedAt": "2026-12-19T19:39:31Z"
+        },
+        {
+            "source": {
+                "id": "214d496d625fc657723cf4da80cff8ce",
+                "name": "Deccan Chronicle",
+                "url": "https://www.deccanchronicle.com",
+                "country": "in"
+            },
+            "title": "Avakai-Amaravati Film, Culture and Literary Festival concludes",
+            "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/avakai-amaravati-film-culture-and-literary-festival-concludes-2015665",
+            "urlToImage": "https://www.deccanchronicle.com/h-upload/2026/12/19/2128936-film.jpg",
+            "publishedAt": "2026-12-19T19:38:59Z"
+        },
         {
             "source": {
                 "id": "d5a02d07558c5563d72576efc406e608",
@@ -3212,42 +3260,6 @@
             "title": "Distributed Graph Generation Using JDM Replication",
             "url": "https://link.springer.com/article/10.1007/s10588-026-09447-3",
             "urlToImage": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1007%2Fs10588-026-09447-3/MediaObjects/10588_2026_9447_Fig1_HTML.png",
-            "publishedAt": "2026-12-16 00:00:00"
-        },
-        {
-            "source": {
-                "name": "springer"
-            },
-            "title": "When, how long and how much? Interpretable neural networks for time series regression by learning to mask and aggregate",
-            "url": "https://link.springer.com/article/10.1007/s10618-026-01267-y",
-            "urlToImage": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1007%2Fs10618-026-01267-y/MediaObjects/10618_2026_1267_Fig1_HTML.png",
-            "publishedAt": "2026-12-16 00:00:00"
-        },
-        {
-            "source": {
-                "name": "springer"
-            },
-            "title": "Reimagining Education: A Comparative Study of Artificial Intelligence and Large Language Model-based Learning Systems and Traditional Education",
-            "url": "https://link.springer.com/article/10.1007/s44196-026-01543-1",
-            "urlToImage": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1007%2Fs44196-026-01543-1/MediaObjects/44196_2026_1543_Fig1_HTML.png",
-            "publishedAt": "2026-12-16 00:00:00"
-        },
-        {
-            "source": {
-                "name": "springer"
-            },
-            "title": "Chitosan-induced permeabilization in yeast and its use for in situ enzymatic measurements",
-            "url": "https://link.springer.com/article/10.1007/s00253-026-14027-1",
-            "urlToImage": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1007%2Fs00253-026-14027-1/MediaObjects/253_2026_14027_Figa_HTML.jpg",
-            "publishedAt": "2026-12-16 00:00:00"
-        },
-        {
-            "source": {
-                "name": "springer"
-            },
-            "title": "Graph-enhanced bidirectional GRU for anomaly detection in power generation environments",
-            "url": "https://link.springer.com/article/10.1007/s10618-026-01262-3",
-            "urlToImage": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1007%2Fs10618-026-01262-3/MediaObjects/10618_2026_1262_Fig1_HTML.png",
             "publishedAt": "2026-12-16 00:00:00"
         }
     ]
