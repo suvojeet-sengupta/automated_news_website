@@ -1,6 +1,126 @@
 {
-    "lastUpdatedAt": "2026-12-24T16:04:31.578327Z",
+    "lastUpdatedAt": "2026-12-24T21:47:27.214379Z",
     "articles": [
+        {
+            "source": {
+                "id": "2b5db686603d0197d748f18d2dc01aec",
+                "name": "Bloomberg Tax News",
+                "url": "https://news.bloombergtax.com",
+                "country": "us"
+            },
+            "title": "California Tax Legislation Targets AI Developers, Affordability",
+            "url": "https://news.bloombergtax.com/daily-tax-report/california-tax-legislation-targets-ai-developers-affordability",
+            "urlToImage": "https://news-api.bloombergtax.com/v1/resize-image?url=https%3A%2F%2Fbloomberg-bna-brightspot.s3.us-east-1.amazonaws.com%2F4d%2F0a%2Fe2de2a0f4817a8f789e2c42dca62%2Fcalifornia.jpg&width=1200&height=630&fit=cover&removeAnimation=true&crop=3995x1540%2B3%2B0",
+            "publishedAt": "2026-12-24T09:45:01Z"
+        },
+        {
+            "source": {
+                "id": "e8a6f4e442b16fd1b769d81525dd6761",
+                "name": "http://forklog.com/",
+                "url": "https://forklog.com",
+                "country": "ru"
+            },
+            "title": "Experts Predict Increased Damage from AI Cyberattacks by 2027",
+            "url": "https://forklog.com/en/experts-predict-increased-damage-from-ai-cyberattacks-by-2027/",
+            "urlToImage": "https://forklog.com/wp-content/uploads/img-698d34a500b372f8-327582520132098.webp",
+            "publishedAt": "2026-12-24T09:17:29Z"
+        },
+        {
+            "source": {
+                "id": "5464668c1f0466950a0b2fab5249ec6c",
+                "name": "The Economic Times",
+                "url": "https://economictimes.indiatimes.com",
+                "country": "in"
+            },
+            "title": "OpenAI reveals details on virtual wedding arranged by agents",
+            "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-reveals-details-on-virtual-wedding-arranged-by-agents/articleshow/137009612.cms",
+            "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-57380,resizemode-75,msid-137009612/tech/artificial-intelligence/openai-reveals-details-on-virtual-wedding-arranged-by-agents.jpg",
+            "publishedAt": "2026-12-24T09:12:08Z"
+        },
+        {
+            "source": {
+                "id": "7eeaf9a839918543cc708f2d331c3be4",
+                "name": "Free Press Journal",
+                "url": "https://www.freepressjournal.in",
+                "country": "in"
+            },
+            "title": "The AI Revolution In 2026: How Technology Transformed Businesses & Redefined Jobs",
+            "url": "https://www.freepressjournal.in/business/the-ai-revolution-in-2026-how-technology-transformed-businesses-redefined-jobs-2",
+            "urlToImage": "https://media.assettype.com/freepressjournal/2026-12-24/3jw9nkk2/artificial-intelligence.jpg",
+            "publishedAt": "2026-12-24T09:11:22Z"
+        },
+        {
+            "source": {
+                "id": "c5725557f39c24c8b029ee39900a8406",
+                "name": "The Tribune",
+                "url": "https://www.tribuneindia.com",
+                "country": "in"
+            },
+            "title": "Lord’s Mark Industries Makes History with First Export of World’s First AI",
+            "url": "https://www.tribuneindia.com/news/business/lords-mark-industries-makes-history-with-first-export-of-worlds-first-ai-based-dialysis-machine-to-the-usa-2-2/",
+            "urlToImage": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTc3YjU2MTEwLWZmNzgtMTFmMS05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+            "publishedAt": "2026-12-24T08:58:08Z"
+        },
+        {
+            "source": {
+                "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
+                "name": "Devdiscourse",
+                "url": "https://www.devdiscourse.com",
+                "country": "in"
+            },
+            "title": "Lord’s Mark Industries Makes History with First Export of World’s First AI-Based Dialysis Machine to the USA",
+            "url": "https://www.devdiscourse.com/article/business/4025566-lords-mark-industries-makes-history-with-first-export-of-worlds-first-ai-based-dialysis-machine-to-the-usa",
+            "urlToImage": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/24_12_2026_13_55_53_0005907.jpg&width=920&format=jpeg",
+            "publishedAt": "2026-12-24T08:25:56Z"
+        },
+        {
+            "source": {
+                "id": "c5725557f39c24c8b029ee39900a8406",
+                "name": "The Tribune",
+                "url": "https://www.tribuneindia.com",
+                "country": "in"
+            },
+            "title": "Lord’s Mark Industries Makes History with First Export of World’s First AI",
+            "url": "https://www.tribuneindia.com/news/business/lords-mark-industries-makes-history-with-first-export-of-worlds-first-ai-based-dialysis-machine-to-the-usa/",
+            "urlToImage": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTQyMjA0OGQwLWZmNzMtMTFmMS05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+            "publishedAt": "2026-12-24T08:23:04Z"
+        },
+        {
+            "source": {
+                "id": "dcb757ba5480d7edec9ca152d58b7d3d",
+                "name": "Swissinfo (EN)",
+                "url": "https://www.swissinfo.ch",
+                "country": "ch"
+            },
+            "title": "AI and quantum computing raise questions over Swiss e-voting security",
+            "url": "https://www.swissinfo.ch/eng/swiss-politics/ai-and-quantum-computing-raise-questions-over-swiss-e-voting-security/92583472",
+            "urlToImage": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/keystone-highres-386769456.jpg?ver=419eb690&fit=1200,800",
+            "publishedAt": "2026-12-24T08:00:00Z"
+        },
+        {
+            "source": {
+                "id": "91120a92e0d24e24fbffb6d0affabfe6",
+                "name": "Bangkok Post",
+                "url": "https://www.bangkokpost.com",
+                "country": "th"
+            },
+            "title": "How could US chip laws impact China and global trade?",
+            "url": "https://www.bangkokpost.com/business/general/3378211/how-could-us-chip-laws-impact-china-and-global-trade",
+            "urlToImage": "https://static.bangkokpost.com/media/content/20261224/c1_3378211_261224151641_700.jpg",
+            "publishedAt": "2026-12-24T07:45:00Z"
+        },
+        {
+            "source": {
+                "id": "eba2f6a49db29efc8343807ba675665f",
+                "name": "NewsBytes",
+                "url": "https://www.newsbytesapp.com",
+                "country": "in"
+            },
+            "title": "SEC asks Anthropic to use super intelligence in IPO paperwork",
+            "url": "https://www.newsbytesapp.com/news/business/sec-asks-anthropic-to-use-super-intelligence-in-ipo-paperwork/tldr",
+            "urlToImage": "https://i.cdn.newsbytesapp.com/images/l144_25981798098173.jpg",
+            "publishedAt": "2026-12-24T07:43:56Z"
+        },
         {
             "source": {
                 "id": "ed23d65928efaec6669dd2212a773d9f",
@@ -120,6 +240,96 @@
             "url": "https://www.news18.com/india/the-deepfake-threat-how-artificial-intelligence-changed-the-misinformation-game-ws-ekl-10481035.html",
             "urlToImage": "https://images.news18.com/ibnlive/uploads/2026/12/image-2026-12-29bdc95dd9948aca2a50e4ce2c5bcf26-1200x675.jpg",
             "publishedAt": "2026-12-24T03:00:39Z"
+        },
+        {
+            "source": {
+                "name": "newsx"
+            },
+            "title": "Shaping India's Digital Future in 2027: Enabling Secure, Resilient and Scalable Enterprises",
+            "url": "https://www.newsx.com/brand-desk/shaping-indias-digital-future-in-2027-enabling-secure-resilient-and-scalable-enterprises-300947/",
+            "urlToImage": "https://www.newsx.com/wp-content/uploads/2026/12/pnn_1.jpg",
+            "publishedAt": "2026-12-24 08:33:20"
+        },
+        {
+            "source": {
+                "name": "news_herald"
+            },
+            "title": "A guide to understanding AI jargon, from ‘alignment’ to ‘hallucinations’",
+            "url": "https://www.news-herald.com/2026/12/24/ai-jargon-guide/",
+            "urlToImage": "https://www.news-herald.com/wp-content/uploads/2026/12/US_AI_Glossary_943_5-1.jpg?w=1600&resize=1600,900",
+            "publishedAt": "2026-12-24 08:31:05"
+        },
+        {
+            "source": {
+                "name": "dailypress"
+            },
+            "title": "A guide to understanding AI jargon, from ‘alignment’ to ‘hallucinations’",
+            "url": "https://www.dailypress.com/2026/12/24/ai-jargon-guide/",
+            "urlToImage": "https://www.dailypress.com/wp-content/uploads/2026/12/US_AI_Glossary_943_5-1.jpg?w=1600&resize=1600,900",
+            "publishedAt": "2026-12-24 08:30:56"
+        },
+        {
+            "source": {
+                "name": "pottsmerc"
+            },
+            "title": "A guide to understanding AI jargon, from ‘alignment’ to ‘hallucinations’",
+            "url": "https://www.pottsmerc.com/2026/12/24/ai-jargon-guide/",
+            "urlToImage": "https://www.pottsmerc.com/wp-content/uploads/2026/12/US_AI_Glossary_943_5-1.jpg?w=1600&resize=1600,900",
+            "publishedAt": "2026-12-24 08:30:21"
+        },
+        {
+            "source": {
+                "name": "itbrief_in"
+            },
+            "title": "OpenEverest 2.0 adds modular Kubernetes database platform",
+            "url": "https://itbrief.in/story/openeverest-2-0-adds-modular-kubernetes-database-platform",
+            "urlToImage": "https://itbrief.in/uploads/story/2026/12/24/compatible_kate-obiidykhata-and-sergey-pronin-story-329375.jpg",
+            "publishedAt": "2026-12-24 08:30:00"
+        },
+        {
+            "source": {
+                "name": "pcquest"
+            },
+            "title": "I tested AI on my smartphone without internet: Here's what actually worked",
+            "url": "https://www.pcquest.com/how-tos/how-to-run-ai-without-internet-on-your-smartphone-12943338",
+            "urlToImage": "https://img-cdn.publive.online/pcq/media/media_files/2026/12/24/offline-ai-smartphone-google-ai-edge-gallery-2026-12-24-12-55-42.webp",
+            "publishedAt": "2026-12-24 07:26:19"
+        },
+        {
+            "source": {
+                "name": "computerweekly"
+            },
+            "title": "Core42 looks beyond GPUs as UAE builds infrastructure for next phase of AI",
+            "url": "https://www.computerweekly.com/news/366656164/Core42-looks-beyond-GPUs-as-UAE-builds-infrastructure-for-next-phase-of-AI",
+            "urlToImage": "https://cdn.ttgtmedia.com/visuals/German/article/artificial-intelligence-brain-adobe.jpg",
+            "publishedAt": "2026-12-24 07:15:00"
+        },
+        {
+            "source": {
+                "name": "headtopics"
+            },
+            "title": "China's Cheap Power Gives AI Compute Edge, but CSG Institute Urges Market Integration",
+            "url": "https://us.headtopics.com/news/china-s-cheap-power-gives-ai-compute-edge-but-csg-91006795",
+            "urlToImage": "https://i.headtopics.com/images/2026/12/24/newsformal/china-s-cheap-power-gives-ai-compute-edge-but-csg-china-s-cheap-power-gives-ai-compute-edge-but-csg-562FC1D0B44795D1997907F66E6B6BE7-16x9.webp",
+            "publishedAt": "2026-12-24 06:23:00"
+        },
+        {
+            "source": {
+                "name": "business-standard"
+            },
+            "title": "Inside Elon Musk's decade-long relationship with Nvidia CEO Jensen Huang",
+            "url": "https://www.business-standard.com/world-news/inside-elon-musk-s-decade-long-relationship-with-nvidia-ceo-jensen-huang-126122400278_1.html",
+            "urlToImage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/30/full/1790741770-7533.jpg",
+            "publishedAt": "2026-12-24 05:57:57"
+        },
+        {
+            "source": {
+                "name": "sbsun"
+            },
+            "title": "A guide to understanding AI jargon, from ‘alignment’ to ‘hallucinations’",
+            "url": "https://www.sbsun.com/2026/12/24/ai-jargon-guide/",
+            "urlToImage": "https://www.sbsun.com/wp-content/uploads/2026/12/US_AI_Glossary_943_5-1.jpg?w=1600&resize=1600,900",
+            "publishedAt": "2026-12-24 05:31:00"
         },
         {
             "source": {
@@ -3141,213 +3351,6 @@
             "url": "https://timesofindia.indiatimes.com/world/us/ai-to-direct-planes-humans-to-step-in-during-emergencies-faas-big-automation-push/articleshow/136868666.cms",
             "urlToImage": "https://static.toiimg.com/thumb/msid-136868820,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
             "publishedAt": "2026-12-19T04:39:00Z"
-        },
-        {
-            "source": {
-                "id": "e8d7ea30b7c7cf50d2b88be83a09a0fa",
-                "name": "InvenGlobal",
-                "url": "https://www.invenglobal.com",
-                "country": "us"
-            },
-            "title": "Tim Sweeney says Epic speaks out on AI because smaller developers fear backlash",
-            "url": "https://www.invenglobal.com/articles/30241/tim-sweeney-says-epic-speaks-out-on-ai-because-smaller-developers-fear-backlash",
-            "urlToImage": "https://static.invenglobal.com/upload/image/2026/12/19/i1797654501545511.jpeg",
-            "publishedAt": "2026-12-19T04:28:23Z"
-        },
-        {
-            "source": {
-                "id": "91120a92e0d24e24fbffb6d0affabfe6",
-                "name": "Bangkok Post",
-                "url": "https://www.bangkokpost.com",
-                "country": "th"
-            },
-            "title": "AI supercharges cybercrime, putting Thai firms at risk",
-            "url": "https://www.bangkokpost.com/business/general/3374955/ai-supercharges-cybercrime-putting-thai-firms-at-risk",
-            "urlToImage": "https://static.bangkokpost.com/media/content/20261219/c1_3374955_261219070818_700.jpg",
-            "publishedAt": "2026-12-19T00:06:00Z"
-        },
-        {
-            "source": {
-                "id": "85e5403407038478a5e7d8d100ff8e8f",
-                "name": "CP24 Toronto",
-                "url": "https://www.cp24.com",
-                "country": "ca"
-            },
-            "title": "OpenAI wants Tumbler Ridge lawsuits moved to B.C.",
-            "url": "https://www.cp24.com/news/canada/2026/12/18/openai-wants-tumbler-ridge-lawsuits-moved-from-california-to-bc/",
-            "urlToImage": "https://www.cp24.com/resizer/v2/BUVZKYL6OGPUUXULPRP7UIRGCU.jpg?smart=true&auth=bf03121d28b1bfcb208e083ad9fdfdcc0efbc1cad9a317d5fa8f8ba33fcb3c4a&width=1200&height=630",
-            "publishedAt": "2026-12-19T00:05:59Z"
-        },
-        {
-            "source": {
-                "id": "c5725557f39c24c8b029ee39900a8406",
-                "name": "The Tribune",
-                "url": "https://www.tribuneindia.com",
-                "country": "in"
-            },
-            "title": "Education Revolution in Punjab providing to be a Big Boon for the state",
-            "url": "https://www.tribuneindia.com/news/advertorial/education-revolution-in-punjab-providing-to-be-a-big-boon-for-the-state/",
-            "urlToImage": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWFjMmIwM2IwLWZiNTgtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
-            "publishedAt": "2026-12-19T00:05:49Z"
-        },
-        {
-            "source": {
-                "name": "digitaltrends"
-            },
-            "title": "The Year AI Became Unavoidable: 2026 Technology in Review",
-            "url": "https://www.digitaltrends.com/computing/the-year-ai-became-unavoidable-2026-technology-in-review/",
-            "urlToImage": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-unavoidable-editorial-collage-of-hands-and-hardware.jpeg?resize=440%2C292&ssl=1",
-            "publishedAt": "2026-12-19 17:00:00"
-        },
-        {
-            "source": {
-                "name": "ieee_spectrum"
-            },
-            "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-            "url": "https://spectrum.ieee.org/california-deepfake-law",
-            "urlToImage": "https://spectrum.ieee.org/media-library/abstract-portrait-of-a-bespectacled-person-fragmented-by-digital-glitch-blocks.png?id=68899479&width=980",
-            "publishedAt": "2026-12-19 14:00:01"
-        },
-        {
-            "source": {
-                "name": "middlebury_edu"
-            },
-            "title": "Phil Chodrow",
-            "url": "https://www.middlebury.edu/college/people/phil-chodrow",
-            "urlToImage": "https://www.middlebury.edu/college/sites/default/files/2024-09/cartoon-avatar-trimmed.png?fv=OMSIs9sC",
-            "publishedAt": "2026-12-19 09:47:56"
-        },
-        {
-            "source": {
-                "name": "tomsguide"
-            },
-            "title": "I went inside Arm’s HQ to play the future of Android gaming — Mali G2-Ultra NX just gave mobile its real ‘desktop graphics’ moment",
-            "url": "https://www.tomsguide.com/phones/android-phones/i-went-inside-arms-hq-to-play-the-future-of-android-gaming-mali-g2-ultra-nx-just-gave-mobile-its-real-desktop-graphics-moment",
-            "urlToImage": "https://cdn.mos.cms.futurecdn.net/4wSrQgy5eSwojKMGfmzUWW-1920-80.png",
-            "publishedAt": "2026-12-19 09:45:00"
-        },
-        {
-            "source": {
-                "name": "middlebury_edu"
-            },
-            "title": "Michael Linderman",
-            "url": "https://www.middlebury.edu/college/people/michael-linderman",
-            "urlToImage": "https://www.middlebury.edu/college/sites/default/files/2024-06/Linderman_Headshot2_2023.jpg?fv=OxWGYZH0",
-            "publishedAt": "2026-12-19 07:46:38"
-        },
-        {
-            "source": {
-                "name": "edexlive"
-            },
-            "title": "University of Houston brings generative AI into design classrooms to expand creative practice",
-            "url": "https://www.edexlive.com/news/university-of-houston-brings-generative-ai-into-design-classrooms-to-expand-creative-practice",
-            "urlToImage": "https://cf-images.assettype.com/edexlive/2026-12-15/7y283rfe/images.jpg?w=1200&h=675&auto=format%2Ccompress&fit=max&enlarge=true",
-            "publishedAt": "2026-12-19 02:30:00"
-        },
-        {
-            "source": {
-                "name": "devto"
-            },
-            "title": "AI and Civilization — Ch.24: AI and Civilization Transformation [EN]",
-            "url": "https://dev.to/richard_minsoogo/ai-and-civilization-ch24-ai-and-civilization-transformation-en-17ja",
-            "urlToImage": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8chj7a6nqpj5r15tsjev.png",
-            "publishedAt": "2026-12-19 01:59:30"
-        },
-        {
-            "source": {
-                "name": "devto"
-            },
-            "title": "AI and Civilization — Ch.22: AI and the Future of Work [EN]",
-            "url": "https://dev.to/richard_minsoogo/ai-and-civilization-ch22-ai-and-the-future-of-work-en-79p",
-            "urlToImage": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbljffyny5qj2pfbp9tmn.png",
-            "publishedAt": "2026-12-19 01:59:11"
-        },
-        {
-            "source": {
-                "name": "devto"
-            },
-            "title": "AI and Civilization — Ch.21: AI and Post Scarcity [EN]",
-            "url": "https://dev.to/richard_minsoogo/ai-and-civilization-ch21-ai-and-post-scarcity-en-b25",
-            "urlToImage": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhoj1d0erzf7x8s9ytnd7.png",
-            "publishedAt": "2026-12-19 01:59:02"
-        },
-        {
-            "source": {
-                "name": "devto"
-            },
-            "title": "AI and Civilization — Ch.20: AI and Economic Transformation [EN]",
-            "url": "https://dev.to/richard_minsoogo/ai-and-civilization-ch20-ai-and-economic-transformation-en-5eim",
-            "urlToImage": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcxl6zifrty6kojn99zlk.png",
-            "publishedAt": "2026-12-19 01:58:53"
-        },
-        {
-            "source": {
-                "name": "newsbreak"
-            },
-            "title": "John Hood: High-tech future requires a spade and a shovel",
-            "url": "https://www.newsbreak.com/the-standard-1593244/5079404064355-john-hood-high-tech-future-requires-a-spade-and-a-shovel",
-            "urlToImage": "https://img.particlenews.com/img/id/0d2RMp_1IF7EGbz00",
-            "publishedAt": "2026-12-19 00:00:00"
-        },
-        {
-            "source": {
-                "id": "28bc60a23a7bf89e60f893506992a3fe",
-                "name": "Daily Excelsior",
-                "url": "https://www.dailyexcelsior.com",
-                "country": "in"
-            },
-            "title": "Surviving and thriving in the AI job crunch",
-            "url": "https://www.dailyexcelsior.com/surviving-and-thriving-in-the-ai-job-crunch/",
-            "urlToImage": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYWQ2YTg2MGIwLWZiM2EtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
-            "publishedAt": "2026-12-18T23:29:01Z"
-        },
-        {
-            "source": {
-                "id": "7f6e8514e9d8f8376aaa9a7229861518",
-                "name": "PerthNow",
-                "url": "https://www.perthnow.com.au",
-                "country": "au"
-            },
-            "title": "David Letterman says turning 80 ‘scares the hell out of me’ as he reflects on mortality",
-            "url": "https://www.perthnow.com.au/entertainment/celebrity-gossip/david-letterman-says-turning-80-scares-the-hell-out-of-me-as-he-reflects-on-mortality-c-23320759",
-            "urlToImage": "https://images.perthnow.com.au/publication/C-23320759/45418ea4496c2161013926189bcc2ad602ee5ecc-16x9-x0y192w2048h1152.jpg?imwidth=1200",
-            "publishedAt": "2026-12-18T23:08:37Z"
-        },
-        {
-            "source": {
-                "id": "d708b971b2f5b1049778dcf0e6f9ef3e",
-                "name": "Times Now",
-                "url": "https://www.timesnownews.com",
-                "country": "in"
-            },
-            "title": "'AI Chernobyl': Google DeepMind Researcher Neel Nanda Quits, Warns Rogue Agents Could Trigger Disaster",
-            "url": "https://www.timesnownews.com/world/ai-chernobyl-google-deepmind-researcher-neel-nanda-quits-warns-rogue-agents-could-trigger-disaster-article-156696069",
-            "urlToImage": "https://images.timesnownews.com/thumb/msid-156696071,thumbsize-160859,width-1280,height-720,resizemode-75/156696071.jpg",
-            "publishedAt": "2026-12-18T22:55:53Z"
-        },
-        {
-            "source": {
-                "id": "cadb39a62eb53fe1fd1524fc363c0a5f",
-                "name": "BayToday",
-                "url": "https://www.baytoday.ca",
-                "country": "ca"
-            },
-            "title": "OpenAI wants Tumbler Ridge lawsuits moved from California to B.C.",
-            "url": "https://www.baytoday.ca/national-news/openai-wants-tumbler-ridge-lawsuits-moved-from-california-to-bc-13151016",
-            "urlToImage": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/cc2f1feac1b9bf3ca4610e473faacf3ac5fdaa091fe2dbdc7c566a99bdb12367.jpg;w=1200;h=800;mode=crop",
-            "publishedAt": "2026-12-18T22:46:17Z"
-        },
-        {
-            "source": {
-                "id": "0ce70f407e0fa82ddaeeb29243aa8210",
-                "name": "SooToday",
-                "url": "https://www.sootoday.com",
-                "country": "ca"
-            },
-            "title": "OpenAI wants Tumbler Ridge lawsuits moved from California to B.C.",
-            "url": "https://www.sootoday.com/national-news/openai-wants-tumbler-ridge-lawsuits-moved-from-california-to-bc-13151016",
-            "urlToImage": "https://www.vmcdn.ca/f/files/shared/feeds/cp/2026/12/cc2f1feac1b9bf3ca4610e473faacf3ac5fdaa091fe2dbdc7c566a99bdb12367.jpg;w=1200;h=800;mode=crop",
-            "publishedAt": "2026-12-18T22:46:17Z"
         }
     ]
 }
