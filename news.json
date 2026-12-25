@@ -1,6 +1,126 @@
 {
-    "lastUpdatedAt": "2026-12-24T21:47:27.214379Z",
+    "lastUpdatedAt": "2026-12-25T02:05:44.139607Z",
     "articles": [
+        {
+            "source": {
+                "id": "3e4122758db1be4339b4546c2c317037",
+                "name": "Omaha World-Herald",
+                "url": "https://omaha.com",
+                "country": "us"
+            },
+            "title": "Should we worry about AI taking over? Experts weigh in",
+            "url": "https://omaha.com/news/state-regional/article_008dfd6c-5b45-4e62-857f-b74245efd7f2.html",
+            "urlToImage": "https://bloximages.newyork1.vip.townnews.com/omaha.com/content/tncms/assets/v3/editorial/0/08/008dfd6c-5b45-4e62-857f-b74245efd7f2/6b2c0e9a8567c.preview.jpg?crop=1752%2C920%2C5%2C95&resize=1200%2C630&order=crop%2Cresize",
+            "publishedAt": "2026-12-24T14:00:00Z"
+        },
+        {
+            "source": {
+                "id": "3bd4bd306c42647825fa42989624c036",
+                "name": "Livemint",
+                "url": "https://www.livemint.com",
+                "country": "in"
+            },
+            "title": "Govt picks 23 startups for RDI support, Sarvam AI, Lohum bag ₹250 crore each",
+            "url": "https://www.livemint.com/industry/govt-picks-23-startups-for-rdi-support-sarvam-ai-lohum-bag-250-crore-each-11798114191880.html",
+            "urlToImage": "https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/rupee_1708592614056_1798119552868_CjVL_199a3789-f1c1-4878-be8d-9ce54d8cc23e_tJPY.jpg",
+            "publishedAt": "2026-12-24T13:43:53Z"
+        },
+        {
+            "source": {
+                "id": "ab5c2ecaa19b1c4aaa371bd0c44b032c",
+                "name": "The News International",
+                "url": "https://www.thenews.com.pk",
+                "country": "pk"
+            },
+            "title": "OpenAI brings back AI model after agents plan a wedding and create ‘daughter’",
+            "url": "https://www.thenews.com.pk/latest/1428903-openai-brings-back-ai-model-after-agents-plan-a-wedding-and-create-daughter",
+            "urlToImage": "https://www.thenews.com.pk/assets/uploads/2026-12-24/1428903_062839_updates.jpg",
+            "publishedAt": "2026-12-24T13:28:00Z"
+        },
+        {
+            "source": {
+                "id": "8e6a3c91c14a7267c52e13a72ed4cdd6",
+                "name": "CBC.ca",
+                "url": "https://www.cbc.ca",
+                "country": "ca"
+            },
+            "title": "Union leader concerned about growing reliance on AI translation tools",
+            "url": "https://www.cbc.ca/news/canada/ottawa/union-leader-concerned-about-growing-reliance-on-ai-translation-tools-9.7474153",
+            "urlToImage": "https://i.cbc.ca/ais/f2a601fd-8af1-4ccc-82c3-f66eb913acb0,1798118344868/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C449%2C8230%2C4629%29%3BResize%3D620",
+            "publishedAt": "2026-12-24T13:20:35Z"
+        },
+        {
+            "source": {
+                "id": "c5725557f39c24c8b029ee39900a8406",
+                "name": "The Tribune",
+                "url": "https://www.tribuneindia.com",
+                "country": "in"
+            },
+            "title": "AI poses job risks for junior IT engineers, customer support staff: Govt",
+            "url": "https://www.tribuneindia.com/news/business/ai-poses-job-risks-for-junior-it-engineers-customer-support-staff-govt/",
+            "urlToImage": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWQzOTE4ODYwLWZmOWItMTFmMS05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+            "publishedAt": "2026-12-24T13:13:28Z"
+        },
+        {
+            "source": {
+                "id": "c5725557f39c24c8b029ee39900a8406",
+                "name": "The Tribune",
+                "url": "https://www.tribuneindia.com",
+                "country": "in"
+            },
+            "title": "Digital tourism push, Gen Z travellers and domestic demand to drive India's tourism growth in 2027",
+            "url": "https://www.tribuneindia.com/news/business/digital-tourism-push-gen-z-travellers-and-domestic-demand-to-drive-indias-tourism-growth-in-2027/",
+            "urlToImage": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWUyM2Y5YjgwLWZmOTctMTFmMS05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
+            "publishedAt": "2026-12-24T12:41:36Z"
+        },
+        {
+            "source": {
+                "id": "9a9a0fb79c70bbf499d39baca94921ae",
+                "name": "Times of India",
+                "url": "https://timesofindia.indiatimes.com",
+                "country": "in"
+            },
+            "title": "Days after criticising OpenAI, Anthropic and other frontier labs for cashing in on crises that they have created, Microsoft CEO Satya Nadella tells the 'fire problem' that AI Agents have created",
+            "url": "https://timesofindia.indiatimes.com/technology/tech-news/days-after-criticising-openai-anthropic-and-other-frontier-labs-for-cashing-in-on-crises-that-they-have-created-microsoft-ceo-satya-nadella-tells-the-fire-problem-that-ai-agents-have-created/articleshow/137016002.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/msid-137016042,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "publishedAt": "2026-12-24T12:38:00Z"
+        },
+        {
+            "source": {
+                "id": "7c666ee953f873d3057b310220f510df",
+                "name": "The Manila Times",
+                "url": "https://www.manilatimes.net",
+                "country": "ph"
+            },
+            "title": "Alpha Modus Holdings, Inc. Proposes Acquisition of 51% Controlling Stake in CycleX to Accelerate Global RWA Issuance and Compliant Liquidity Infrastructure",
+            "url": "https://www.manilatimes.net/2026/12/24/tmt-newswire/globenewswire/alpha-modus-holdings-inc-proposes-acquisition-of-51-controlling-stake-in-cyclex-to-accelerate-global-rwa-issuance-and-compliant-liquidity-infrastructure/2497322",
+            "urlToImage": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+            "publishedAt": "2026-12-24T12:15:10Z"
+        },
+        {
+            "source": {
+                "id": "1e30d944d63d9090db5a2c2e28a8772f",
+                "name": "The Star",
+                "url": "https://www.thestar.com.my",
+                "country": "my"
+            },
+            "title": "S. Korea to help young adults delete parent-uploaded childhood posts",
+            "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/24/s-korea-to-help-young-adults-delete-parent-uploaded-childhood-posts",
+            "urlToImage": "https://apicms.thestar.com.my/uploads/images/2026/12/24/4278446.png",
+            "publishedAt": "2026-12-24T12:12:00Z"
+        },
+        {
+            "source": {
+                "id": "ab5c2ecaa19b1c4aaa371bd0c44b032c",
+                "name": "The News International",
+                "url": "https://www.thenews.com.pk",
+                "country": "pk"
+            },
+            "title": "Superintelligence has arrived: Is the world ready?",
+            "url": "https://www.thenews.com.pk/latest/1428890-superintelligence-has-arrived-is-the-world-ready",
+            "urlToImage": "https://www.thenews.com.pk/assets/uploads/2026-12-24/1428890_045217_updates.jpg",
+            "publishedAt": "2026-12-24T11:52:00Z"
+        },
         {
             "source": {
                 "id": "2b5db686603d0197d748f18d2dc01aec",
@@ -240,6 +360,96 @@
             "url": "https://www.news18.com/india/the-deepfake-threat-how-artificial-intelligence-changed-the-misinformation-game-ws-ekl-10481035.html",
             "urlToImage": "https://images.news18.com/ibnlive/uploads/2026/12/image-2026-12-29bdc95dd9948aca2a50e4ce2c5bcf26-1200x675.jpg",
             "publishedAt": "2026-12-24T03:00:39Z"
+        },
+        {
+            "source": {
+                "name": "menafn"
+            },
+            "title": "India Moots Guardrails For AI, Puts Human Safety At The Core",
+            "url": "https://menafn.com/1112162819/India-Moots-Guardrails-For-AI-Puts-Human-Safety-At-The-Core",
+            "urlToImage": "https://menafn.com/rss/2026-12/24/LM_b842aimage_story.jpg",
+            "publishedAt": "2026-12-24 13:30:45"
+        },
+        {
+            "source": {
+                "name": "dailycamera"
+            },
+            "title": "A guide to understanding AI jargon, from ‘alignment’ to ‘hallucinations’",
+            "url": "https://www.dailycamera.com/2026/12/24/ai-jargon-guide/",
+            "urlToImage": "https://www.dailycamera.com/wp-content/uploads/2026/12/US_AI_Glossary_943_5-1.jpg?w=1400px&strip=all",
+            "publishedAt": "2026-12-24 13:30:21"
+        },
+        {
+            "source": {
+                "name": "reporterherald"
+            },
+            "title": "A guide to understanding AI jargon, from ‘alignment’ to ‘hallucinations’",
+            "url": "https://www.reporterherald.com/2026/12/24/ai-jargon-guide/",
+            "urlToImage": "https://www.reporterherald.com/wp-content/uploads/2026/12/US_AI_Glossary_943_5-1.jpg?w=1400px&strip=all",
+            "publishedAt": "2026-12-24 13:30:21"
+        },
+        {
+            "source": {
+                "name": "canoncitydailyrecord"
+            },
+            "title": "A guide to understanding AI jargon, from ‘alignment’ to ‘hallucinations’",
+            "url": "https://www.canoncitydailyrecord.com/2026/12/24/ai-jargon-guide/",
+            "urlToImage": "https://www.canoncitydailyrecord.com/wp-content/uploads/2026/12/US_AI_Glossary_943_5-1.jpg?w=1400px&strip=all",
+            "publishedAt": "2026-12-24 13:30:21"
+        },
+        {
+            "source": {
+                "name": "greeleytribune"
+            },
+            "title": "A guide to understanding AI jargon, from ‘alignment’ to ‘hallucinations’",
+            "url": "https://www.greeleytribune.com/2026/12/24/ai-jargon-guide/",
+            "urlToImage": "https://www.greeleytribune.com/wp-content/uploads/2026/12/US_AI_Glossary_943_5-1.jpg?w=1400px&strip=all",
+            "publishedAt": "2026-12-24 13:30:21"
+        },
+        {
+            "source": {
+                "name": "timescall"
+            },
+            "title": "A guide to understanding AI jargon, from ‘alignment’ to ‘hallucinations’",
+            "url": "https://www.timescall.com/2026/12/24/ai-jargon-guide/",
+            "urlToImage": "https://www.timescall.com/wp-content/uploads/2026/12/US_AI_Glossary_943_5-1.jpg?w=1400px&strip=all",
+            "publishedAt": "2026-12-24 13:30:21"
+        },
+        {
+            "source": {
+                "name": "troyrecord"
+            },
+            "title": "A guide to understanding AI jargon, from ‘alignment’ to ‘hallucinations’",
+            "url": "https://www.troyrecord.com/2026/12/24/ai-jargon-guide/",
+            "urlToImage": "https://www.troyrecord.com/wp-content/uploads/2026/12/US_AI_Glossary_943_5-1.jpg?w=1400px&strip=all",
+            "publishedAt": "2026-12-24 13:30:21"
+        },
+        {
+            "source": {
+                "name": "bostonherald"
+            },
+            "title": "A guide to understanding AI jargon, from ‘alignment’ to ‘hallucinations’",
+            "url": "https://www.bostonherald.com/2026/12/24/ai-jargon-guide/",
+            "urlToImage": "https://www.bostonherald.com/wp-content/uploads/2026/12/US_AI_Glossary_943_5-1.jpg?w=1400px&strip=all",
+            "publishedAt": "2026-12-24 13:30:21"
+        },
+        {
+            "source": {
+                "name": "fortune"
+            },
+            "title": "China has 16 million one-person companies. A Stanford economist says the U.S. office is safe, for now",
+            "url": "https://fortune.com/2026/12/24/china-one-person-companies-ai-office-nicholas-bloom/",
+            "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1417304264.jpg?w=2048",
+            "publishedAt": "2026-12-24 13:00:00"
+        },
+        {
+            "source": {
+                "name": "toi"
+            },
+            "title": "Inside the friendship of Silicon Valley's two most powerful CEOs, Elon Musk and Jensen Huang: How it changed over the years and after Alice Huang affair",
+            "url": "https://timesofindia.indiatimes.com/technology/tech-news/inside-the-friendship-of-silicon-valleys-two-most-powerful-ceos-elon-musk-and-jensen-huang-how-it-changed-over-the-years-and-after-alice-huang-affair/articleshow/137016341.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137016379/137016379.jpg",
+            "publishedAt": "2026-12-24 12:51:25"
         },
         {
             "source": {
@@ -3111,246 +3321,6 @@
             "url": "https://www.masslive.com/politics/2026/12/from-ai-to-affordability-state-attorneys-general-set-to-tackle-top-voter-concerns.html",
             "urlToImage": "https://www.masslive.com/resizer/v2/HEFYE7CBUFBCVIWAZPS54HLRD4.JPG?auth=5609da581d2ea72b5cb673a7d5cf8c05255bfc5eef88095428dfc9108dc45cba&width=1280&smart=true",
             "publishedAt": "2026-12-19T10:50:00Z"
-        },
-        {
-            "source": {
-                "id": "28bc60a23a7bf89e60f893506992a3fe",
-                "name": "Daily Excelsior",
-                "url": "https://www.dailyexcelsior.com",
-                "country": "in"
-            },
-            "title": "powered digital twin to help plan, operate AI data centres",
-            "url": "https://www.dailyexcelsior.com/deloitte-india-launches-nvidia-powered-digital-twin-to-help-plan-operate-ai-data-centres/",
-            "urlToImage": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYWYyNzZhNzcwLWZiOTQtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
-            "publishedAt": "2026-12-19T10:14:15Z"
-        },
-        {
-            "source": {
-                "id": "5464668c1f0466950a0b2fab5249ec6c",
-                "name": "The Economic Times",
-                "url": "https://economictimes.indiatimes.com",
-                "country": "in"
-            },
-            "title": "Wall Street’s value trade faces shakeup in best year since 2000",
-            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-value-trade-faces-shakeup-in-best-year-since-2000/articleshow/136872655.cms",
-            "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-239140,resizemode-75,msid-136872655/markets/us-stocks/news/wall-streets-value-trade-faces-shakeup-in-best-year-since-2000.jpg",
-            "publishedAt": "2026-12-19T09:00:05Z"
-        },
-        {
-            "source": {
-                "id": "4c8b69bf547b577f84acbba5157b439c",
-                "name": "RTE.ie",
-                "url": "https://www.rte.ie",
-                "country": "ie"
-            },
-            "title": "Paper Tiger director James Gray on the future of cinema",
-            "url": "https://www.rte.ie/entertainment/2026/1219/1602914-paper-tiger-director-james-gray-on-the-future-of-cinema/",
-            "urlToImage": "https://www.rte.ie/images/002579f7-1600.jpg",
-            "publishedAt": "2026-12-19T09:00:00Z"
-        },
-        {
-            "source": {
-                "id": "a3391c15eb1d3136f9b9dd080940d0e8",
-                "name": "The Nation",
-                "url": "https://www.nation.com.pk",
-                "country": "pk"
-            },
-            "title": "Google DeepMind AI safety researcher resigns, warns AI development is moving too fast",
-            "url": "https://www.nation.com.pk/19-Dec-2026/google-deepmind-ai-safety-researcher-resigns-warns-ai-development-moving-fast",
-            "urlToImage": "https://www.nation.com.pk/digital_images/large/2026-12-19/google-deepmind-ai-safety-researcher-resigns-warns-ai-development-moving-fast-1797669900-1355.png",
-            "publishedAt": "2026-12-19T08:45:21Z"
-        },
-        {
-            "source": {
-                "id": "9b153bd4f54b13f67b1b831d646a1548",
-                "name": "Deccan Herald",
-                "url": "https://www.deccanherald.com",
-                "country": "in"
-            },
-            "title": "Is Shreya Ghoshal’s voice her own? Indian laws don’t answer it directly",
-            "url": "https://www.deccanherald.com/entertainment/is-shreya-ghoshals-voice-her-own-indian-laws-dont-answer-it-directly-4260390",
-            "urlToImage": "https://media.assettype.com/deccanherald%2F2026-12-19%2Fvs1v2td8%2Fshreya-ghoshal.PNG?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
-            "publishedAt": "2026-12-19T07:57:18Z"
-        },
-        {
-            "source": {
-                "id": "d5029e5cbcb0666e7a5cbd49fab56ad7",
-                "name": "Proto Thema",
-                "url": "https://en.protothema.gr",
-                "country": "gr"
-            },
-            "title": "“An AI Chernobyl is just around the corner”: Senior Google executive resigns and warns of AI risks",
-            "url": "https://en.protothema.gr/2026/12/19/an-ai-chernobyl-is-just-around-the-corner-senior-google-executive-resigns-and-warns-of-ai-risks/",
-            "urlToImage": "https://en.protothema.gr/wp-content/uploads/2026/12/maketa-ai-chernobyl.webp",
-            "publishedAt": "2026-12-19T07:45:00Z"
-        },
-        {
-            "source": {
-                "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
-                "name": "CNBC TV18",
-                "url": "https://www.cnbctv18.com",
-                "country": "in"
-            },
-            "title": "AI hits junior IT hiring in India and globally, threatening entry",
-            "url": "https://www.cnbctv18.com/education/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-20057473.htm",
-            "urlToImage": "https://images.cnbctv18.com/uploads/2026/12/ai-taking-jobs-representative-image-2026-12-5f6a487e949290ce3044f12bd23040ba.jpg?im=FitAndFill,width=1200,height=675",
-            "publishedAt": "2026-12-19T07:44:31Z"
-        },
-        {
-            "source": {
-                "id": "5464668c1f0466950a0b2fab5249ec6c",
-                "name": "The Economic Times",
-                "url": "https://economictimes.indiatimes.com",
-                "country": "in"
-            },
-            "title": "level jobs that built India's IT middle class",
-            "url": "https://economictimes.indiatimes.com/jobs/hr-policies-trends/ai-threatens-the-entry-level-jobs-that-built-indias-it-middle-class/articleshow/136871413.cms",
-            "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-187872,resizemode-75,msid-136871413/jobs/hr-policies-trends/ai-threatens-the-entry-level-jobs-that-built-indias-it-middle-class.jpg",
-            "publishedAt": "2026-12-19T07:27:41Z"
-        },
-        {
-            "source": {
-                "id": "3bd4bd306c42647825fa42989624c036",
-                "name": "Livemint",
-                "url": "https://www.livemint.com",
-                "country": "in"
-            },
-            "title": "Higher-income households account for 46% of AI spending, while lower- and middle-income users catch up: Report",
-            "url": "https://www.livemint.com/technology/higherincome-households-account-for-46-of-ai-spending-while-lower-and-middle-income-users-catch-up-report-11797664682574.html",
-            "urlToImage": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech4_1734536476058_1734536482186.png",
-            "publishedAt": "2026-12-19T07:18:02Z"
-        },
-        {
-            "source": {
-                "id": "c5725557f39c24c8b029ee39900a8406",
-                "name": "The Tribune",
-                "url": "https://www.tribuneindia.com",
-                "country": "in"
-            },
-            "title": "income households account for 46% of AI spending, while lower",
-            "url": "https://www.tribuneindia.com/news/business/higher-income-households-account-for-46-of-ai-spending-while-lower-and-middle-income-users-catch-up-report/",
-            "urlToImage": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTRhMTk2MjEwLWZiN2MtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
-            "publishedAt": "2026-12-19T07:17:39Z"
-        },
-        {
-            "source": {
-                "id": "f2ddccedc9e60d844e7a1045928cad48",
-                "name": "Lokmat Times",
-                "url": "https://www.lokmattimes.com",
-                "country": "in"
-            },
-            "title": "income households account for 46% of AI spending, while lower",
-            "url": "https://www.lokmattimes.com/business/higher-income-households-account-for-46-of-ai-spending-while-lower-and-middle-income-users-catch-up-a001-w01/",
-            "urlToImage": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261219070211_202612.jpg",
-            "publishedAt": "2026-12-19T07:11:35Z"
-        },
-        {
-            "source": {
-                "id": "a7ae5ecb2b2c41a3addf1d2e51ceb032",
-                "name": "Firstpost",
-                "url": "https://www.firstpost.com",
-                "country": "in"
-            },
-            "title": "US FAA plans to use AI to direct aircraft at high altitudes, reduce role of human controllers: Report",
-            "url": "https://www.firstpost.com/world/united-states/us-faa-plans-to-use-ai-to-direct-aircraft-at-high-altitudes-reduce-role-of-human-controllers-report-14067768.html",
-            "urlToImage": "https://images.firstpost.com/uploads/2026/11/wotw3-2026-11-14529f3a6366979d993805d8eefb9730-1200x675.jpg?im=FitAndFill,width=1200,height=675",
-            "publishedAt": "2026-12-19T05:56:33Z"
-        },
-        {
-            "source": {
-                "id": "c6a01ba91c1a2bc3f53f4707110bfee5",
-                "name": "Devdiscourse",
-                "url": "https://www.devdiscourse.com",
-                "country": "in"
-            },
-            "title": "“We're not ready”: Google DeepMind researcher Neel Nanda resigns amid AI safety concerns",
-            "url": "https://www.devdiscourse.com/article/business/4023344-were-not-ready-google-deepmind-researcher-neel-nanda-resigns-amid-ai-safety-concerns",
-            "urlToImage": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/19_12_2026_11_12_53_2264153.jpg&width=920&format=jpeg",
-            "publishedAt": "2026-12-19T05:42:57Z"
-        },
-        {
-            "source": {
-                "id": "c5725557f39c24c8b029ee39900a8406",
-                "name": "The Tribune",
-                "url": "https://www.tribuneindia.com",
-                "country": "in"
-            },
-            "title": "“We're not ready”: Google DeepMind researcher Neel Nanda resigns amid AI safety concerns",
-            "url": "https://www.tribuneindia.com/news/business/were-not-ready-google-deepmind-researcher-neel-nanda-resigns-amid-ai-safety-concerns/",
-            "urlToImage": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTAxOGI2NDEwLWZiNmYtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
-            "publishedAt": "2026-12-19T05:42:34Z"
-        },
-        {
-            "source": {
-                "id": "d5a02d07558c5563d72576efc406e608",
-                "name": "ABC17News.com",
-                "url": "https://abc17news.com",
-                "country": "us"
-            },
-            "title": "5 ways to make your website feel more human in the age of AI",
-            "url": "https://abc17news.com/stacker-small-business/2026/12/18/5-ways-to-make-your-website-feel-more-human-in-the-age-of-ai/",
-            "urlToImage": "https://abc17news.b-cdn.net/abc17news.com/2026/12/Wix-Website-Builders-5-ways-to-make-your-website.jpg",
-            "publishedAt": "2026-12-19T05:40:03Z"
-        },
-        {
-            "source": {
-                "id": "34cc62608b4607dc3a776802caadb7bd",
-                "name": "ThePrint",
-                "url": "https://theprint.in",
-                "country": "in"
-            },
-            "title": "Fadnavis invites global Hindu entrepreneurs to invest in Maharashtra; calls for ethical AI use",
-            "url": "https://theprint.in/india/fadnavis-invites-global-hindu-entrepreneurs-to-invest-in-maharashtra-calls-for-ethical-ai-use/3131019/",
-            "urlToImage": "https://staticprintenglish.theprint.in/wp-content/uploads/2023/06/theprint_default_image_new.jpg",
-            "publishedAt": "2026-12-19T05:16:06Z"
-        },
-        {
-            "source": {
-                "id": "c5725557f39c24c8b029ee39900a8406",
-                "name": "The Tribune",
-                "url": "https://www.tribuneindia.com",
-                "country": "in"
-            },
-            "title": "India Tops Global AI Adoption in 2026, be10X Leads the Charge with 5 Million Professionals Certified",
-            "url": "https://www.tribuneindia.com/news/business/india-tops-global-ai-adoption-in-2026-be10x-leads-the-charge-with-5-million-professionals-certified/",
-            "urlToImage": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTA2ZTZiNmYwLWZiNjgtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
-            "publishedAt": "2026-12-19T04:52:35Z"
-        },
-        {
-            "source": {
-                "id": "f2ddccedc9e60d844e7a1045928cad48",
-                "name": "Lokmat Times",
-                "url": "https://www.lokmattimes.com",
-                "country": "in"
-            },
-            "title": "India Tops Global AI Adoption in 2026, be10X Leads the Charge with 5 Million Professionals Certified",
-            "url": "https://www.lokmattimes.com/business/india-tops-global-ai-adoption-in-2026-be10x-leads-the-charge-with-5-million-professionals-certified-a001-w01/",
-            "urlToImage": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261219045103_202612.jpg",
-            "publishedAt": "2026-12-19T04:51:25Z"
-        },
-        {
-            "source": {
-                "id": "4bf882bd9fc07a7fc3ab723f04e4f261",
-                "name": "CNBC TV18",
-                "url": "https://www.cnbctv18.com",
-                "country": "in"
-            },
-            "title": "FAA officials privately push for AI to take some air traffic control duties: Report",
-            "url": "https://www.cnbctv18.com/business/aviation/faa-officials-privately-push-for-ai-to-take-some-air-traffic-control-duties-report-20057412.htm",
-            "urlToImage": "https://images.cnbctv18.com/uploads/2026/12/image-2026-12-4e7dc73f094465b941d309915b8b14cf.jpg?im=FitAndFill,width=1200,height=675",
-            "publishedAt": "2026-12-19T04:49:50Z"
-        },
-        {
-            "source": {
-                "id": "9a9a0fb79c70bbf499d39baca94921ae",
-                "name": "Times of India",
-                "url": "https://timesofindia.indiatimes.com",
-                "country": "in"
-            },
-            "title": "AI to direct planes, humans to step in during emergencies? FAA's big automation push",
-            "url": "https://timesofindia.indiatimes.com/world/us/ai-to-direct-planes-humans-to-step-in-during-emergencies-faas-big-automation-push/articleshow/136868666.cms",
-            "urlToImage": "https://static.toiimg.com/thumb/msid-136868820,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-            "publishedAt": "2026-12-19T04:39:00Z"
         }
     ]
 }
